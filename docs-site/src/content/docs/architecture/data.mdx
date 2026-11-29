@@ -1,0 +1,35 @@
+---
+title: Data and storage
+description: The stored models, the rules that keep old stores readable, and the backup.
+spec: Backup and stored data
+---
+
+import DataModel from '../../../components/architecture/DataModel.astro';
+
+<p class="lede">All training lives in one SwiftData store on the phone. There is no schema migrator, so every change has to read stores that are already in use.</p>
+
+<DataModel />
+
+A block holds cycles, a cycle repeats its days for a number of weeks, and each day holds planned exercises with their logged sets. Deleting a block removes everything below it. A planned exercise refers to an exercise from the library; if the athlete swaps it during the session, the substitute is kept beside the plan.
+
+A new 1RM creates a new snapshot instead of changing the old one, so a day from months ago still resolves to the 1RM that was valid then.
+
+## Rules for a store without a migrator
+
+- Every stored property has a default or is optional.
+- A stored property is never renamed without keeping its old name for the store.
+- Enums are stored as their raw value in a property ending in `Raw` and read through a typed accessor. The suffix marks the names that must never change.
+- Saving goes through one function that logs failures, so no error is silently dropped.
+- Queries don't filter on optional relationships. The app fetches all rows and filters in code.
+
+## One-time fixes
+
+When old data needs a correction, the fix runs once at launch and is marked as done only after it succeeded. Every fix is safe to run twice: restoring a backup that predates a fix runs it again.
+
+## When the store can't be opened
+
+If the store fails to load, the app shows a blocking error screen instead of starting empty. An empty app would look like a fresh install and invite the athlete to start over on top of their history.
+
+## Backup
+
+Once the athlete picks a backup folder, the app writes a complete backup there after every session and when it goes to the background, and keeps the three newest plus one per day for the last two weeks. A backup restores everything after a reinstall. Every stored property must be part of it; a test fails until a new one is. The format is described in [File formats](/capybara-web/docs/reference/file-formats/).

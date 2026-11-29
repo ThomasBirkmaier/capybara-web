@@ -1,0 +1,32 @@
+---
+title: The Claude exchange
+description: How the app and Claude pass data and plans through a folder.
+spec: Claude exchange
+---
+
+import ExchangeLoop from '../../../components/architecture/ExchangeLoop.astro';
+
+<p class="lede">The app contains no AI. It writes the athlete's data into a folder they picked, and reads back the plans Claude saves there.</p>
+
+<ExchangeLoop />
+
+The export is written again after every change, once a folder is picked. Claude reads it either through the Claude Desktop extension, which answers targeted questions instead of handing over whole files, or from the files themselves. A plan comes back as a `.capyplan` file in `Plans/`; the app can also open one from the share sheet or the clipboard.
+
+## What a plan can be
+
+| Kind | What it may change |
+| --- | --- |
+| Block | A new block, or one that hasn't begun yet replaced |
+| Week | Moves days of the running block and sets their notes |
+| Revision | Only the open days of the running block, never a trained one |
+| History | Closed blocks of past training |
+| Training log | Sets read from a scanned weekly sheet, only on days with nothing logged |
+| Focus | The athlete's focus per main lift and the bike |
+
+Block and week plans may also adjust the 1RM factors of variations. Every kind is shown as a preview first, and nothing changes until the athlete confirms it.
+
+## Why the validator is shared
+
+The extension uses the domain package for the formats and the checks. A plan it saves therefore passes the app's own check, and a plan the app would refuse never reaches the folder. The extension never touches the app or its store and opens no network connection.
+
+The formats are versioned and described in [File formats](/capybara-web/docs/reference/file-formats/). How to use all this as an athlete is in [Plan with Claude](/capybara-web/docs/claude/).

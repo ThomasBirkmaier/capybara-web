@@ -1,0 +1,75 @@
+---
+// Building blocks. Drawn with the docs' theme tokens, so light and dark follow the page.
+---
+<figure class="cap-fig">
+  <div class="cap-fig-scroll">
+<svg viewBox="0 0 800 552" role="img" focusable="false" aria-labelledby="f1t">
+  <title id="f1t">Building blocks: sensors talk to the app shell over Bluetooth; the shell calls the domain package, which owns the store; data goes out only to the calendar, the share sheet, a backup folder and the Claude exchange folder, which Claude Desktop on a Mac may read.</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="ah"/></marker>
+    <marker id="ara" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="ah a"/></marker>
+  </defs>
+  <!-- sensors -->
+  <text class="l" x="16" y="46">SENSORS</text>
+  <rect class="bx d" x="16" y="66" width="140" height="58"/><text class="t" x="28" y="90">Smart trainer</text><text class="s" x="28" y="109">power · speed · ERG</text>
+  <rect class="bx d" x="16" y="140" width="140" height="58"/><text class="t" x="28" y="164">Power pedals</text><text class="s" x="28" y="183">power · cadence</text>
+  <rect class="bx d" x="16" y="214" width="140" height="58"/><text class="t" x="28" y="238">Heart-rate strap</text><text class="s" x="28" y="257">beats per minute</text>
+  <path class="ln" d="M156 95H180M156 169H180M156 243H180M180 95V243"/>
+  <path class="ln" d="M180 108H210" marker-end="url(#ar)"/>
+  <text class="s" x="16" y="296">Bluetooth LE, standard</text><text class="s" x="16" y="312">services only</text>
+  <!-- phone -->
+  <rect class="bx f" x="196" y="24" width="376" height="512"/>
+  <text class="l" x="212" y="46">IPHONE</text>
+  <rect class="bx" x="212" y="62" width="262" height="92"/>
+  <text class="l" x="224" y="82">APP SHELL · SWIFTUI</text>
+  <text class="t" x="224" y="106">Today · Plan · Ride · Progress</text>
+  <text class="s" x="224" y="128">Screens, sensor hub, exchange, backup,</text>
+  <text class="s" x="224" y="143">calendar sync</text>
+  <rect class="bx" x="484" y="62" width="72" height="92"/>
+  <text class="l" x="494" y="82">WIDGET</text><text class="t" x="494" y="106">Live</text><text class="t" x="494" y="123">Activity</text><text class="s" x="494" y="142">rest timer</text>
+  <path class="ln" d="M343 154V184" marker-end="url(#ar)"/><text class="s" x="351" y="174">calls</text>
+  <rect class="bx a" x="212" y="188" width="344" height="222"/>
+  <text class="l a" x="224" y="208">DOMAIN PACKAGE</text>
+  <text class="t" x="224" y="230">CapybaraTraining</text>
+  <g>
+    <rect class="cell" x="224" y="244" width="76" height="34"/><text class="c" x="262" y="265" text-anchor="middle">Models</text>
+    <rect class="cell" x="308" y="244" width="76" height="34"/><text class="c" x="346" y="265" text-anchor="middle">Persistence</text>
+    <rect class="cell" x="392" y="244" width="76" height="34"/><text class="c" x="430" y="265" text-anchor="middle">Session</text>
+    <rect class="cell" x="476" y="244" width="76" height="34"/><text class="c" x="514" y="265" text-anchor="middle">Sensors</text>
+    <rect class="cell" x="224" y="286" width="76" height="34"/><text class="c" x="262" y="307" text-anchor="middle">Strength</text>
+    <rect class="cell" x="308" y="286" width="76" height="34"/><text class="c" x="346" y="307" text-anchor="middle">Cycling</text>
+    <rect class="cell" x="392" y="286" width="76" height="34"/><text class="c" x="430" y="307" text-anchor="middle">Load</text>
+    <rect class="cell" x="476" y="286" width="76" height="34"/><text class="c" x="514" y="307" text-anchor="middle">Focus</text>
+    <rect class="cell" x="224" y="328" width="76" height="34"/><text class="c" x="262" y="349" text-anchor="middle">Interchange</text>
+    <rect class="cell" x="308" y="328" width="76" height="34"/><text class="c" x="346" y="349" text-anchor="middle">Backup</text>
+    <rect class="cell" x="392" y="328" width="76" height="34"/><text class="c" x="430" y="349" text-anchor="middle">FIT export</text>
+    <rect class="cell" x="476" y="328" width="76" height="34"/><text class="c" x="514" y="349" text-anchor="middle">Activities</text>
+  </g>
+  <text class="s" x="224" y="392">Plain, testable Swift. The app links only this package.</text>
+  <path class="ln" d="M296 410V438" marker-end="url(#ar)"/>
+  <path class="ln" d="M472 410V438" marker-end="url(#ar)"/>
+  <rect class="bx" x="212" y="442" width="168" height="78"/><text class="l" x="224" y="462">STORE</text><text class="t" x="224" y="486">SwiftData</text><text class="s" x="224" y="506">10 models, on the phone</text>
+  <rect class="bx" x="388" y="442" width="168" height="78"/><text class="l" x="400" y="462">FILES</text><text class="t" x="400" y="486">Ride recording</text><text class="s" x="400" y="506">1 Hz, saved while riding</text>
+  <!-- out -->
+  <text class="l" x="612" y="46">ONLY WHEN YOU ASK</text>
+  <rect class="bx d" x="612" y="62" width="172" height="50"/><text class="t" x="624" y="84">Calendar</text><text class="s" x="624" y="101">sessions as events</text>
+  <rect class="bx d" x="612" y="122" width="172" height="50"/><text class="t" x="624" y="144">Share sheet, Photos</text><text class="s" x="624" y="161">FIT · image · PDF</text>
+  <rect class="bx d" x="612" y="182" width="172" height="50"/><text class="t" x="624" y="204">Backup folder</text><text class="s" x="624" y="221">once you pick one</text>
+  <rect class="bx a" x="612" y="262" width="172" height="62"/><text class="t" x="624" y="285">Exchange folder</text><text class="s" x="624" y="303">export out, plans in</text>
+  <path class="ln" d="M572 87H608" marker-end="url(#ar)"/>
+  <path class="ln" d="M572 147H608" marker-end="url(#ar)"/>
+  <path class="ln" d="M572 207H608" marker-end="url(#ar)"/>
+  <path class="ln a" d="M576 293H608" marker-start="url(#ara)" marker-end="url(#ara)"/>
+  <path class="ln a" d="M698 328V400" marker-start="url(#ara)" marker-end="url(#ara)"/>
+  <text class="s" x="706" y="360">reads export,</text><text class="s" x="706" y="375">saves plans</text>
+  <rect class="bx d" x="612" y="404" width="172" height="116"/>
+  <text class="l" x="624" y="424">MAC · OPTIONAL</text>
+  <text class="t" x="624" y="448">Claude Desktop</text>
+  <text class="s" x="624" y="468">with the Capybara</text>
+  <text class="s" x="624" y="483">extension, which checks</text>
+  <text class="s" x="624" y="498">plans with the same rules</text>
+  <text class="s" x="624" y="513">as the app</text>
+</svg>
+  </div>
+  <figcaption><b>Fig. 1</b>Building blocks<span class="key"><i class="a"></i>domain and the Claude path</span><span class="key"><i></i>on the phone</span><span class="key"><i class="d"></i>outside, optional</span></figcaption>
+</figure>

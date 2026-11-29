@@ -1,0 +1,41 @@
+---
+title: How Capybara is built
+description: The building blocks of the app and how they work together.
+sidebar:
+  label: Overview
+---
+
+import BuildingBlocks from '../../../components/architecture/BuildingBlocks.astro';
+
+<p class="lede">A thin SwiftUI app around one Swift package that holds the whole domain. Everything stays on the phone, and data leaves it only on the athlete's request.</p>
+
+<BuildingBlocks />
+
+## The parts
+
+| Part | What it does |
+| --- | --- |
+| App shell<br/>`CapybaraIOS/` | SwiftUI screens grouped by tab and feature, plus the few pieces that need the system: Bluetooth, the calendar, files and the share sheet. It holds no training logic. |
+| Domain package<br/>`Packages/CapybaraTraining/` | Data models, the calculation engines for strength and the bike, the session logic, the file formats and their checks. Most of the code and nearly all tests live here. |
+| Live Activity<br/>`CapybaraLiveActivity/` | The rest timer on the Lock Screen and in the Dynamic Island. Its buttons run in the app. |
+| Claude Desktop extension<br/>`Packages/CapybaraMCP/` | An optional MCP server for the Mac. It reads the exchange folder and saves plans after checking them with the domain package's own validators. |
+| File formats<br/>`docs/interchange/` | The export, plan, notes and backup formats and the calculation rules, written down. |
+| Second calculator<br/>`tools/recalc/` | A Python tool that knows only the written calculation rules and recalculates an export, to catch the app and its documents drifting apart. |
+| Specification<br/>`spec/` | What the app shall do, each acceptance criterion with the test that checks it. |
+
+## Principles
+
+- **Thin views, pure logic.** A view shows state and forwards taps. What happens next is decided by plain functions in the package, which take the time as a parameter and never read the clock.
+- **One store, no migrator.** The store holds real training history, so every stored field has a default and keeps its name for good. See [Data and storage](/capybara-web/docs/architecture/data/).
+- **Nothing leaves silently.** Each way out is a step the athlete takes: a calendar entry, a shared file, a chosen folder. The only exception is the map of an imported ride, which loads Apple's map tiles for the area it shows. Any new way out is a product decision, not a code change.
+- **One judge for plans.** The app and the Claude extension check a plan with the same validator, so a plan the extension saves is one the app accepts.
+
+## On these pages
+
+| Page | What it covers |
+| --- | --- |
+| [The domain package](/capybara-web/docs/architecture/domain/) | Its folders, what each holds, and how the app calls it |
+| [Data and storage](/capybara-web/docs/architecture/data/) | The ten models, the rules that keep old stores readable, one-time fixes and the backup |
+| [Sessions and sensors](/capybara-web/docs/architecture/sessions/) | The training session, the shared stopwatch, and a ride from sensor to recording |
+| [The Claude exchange](/capybara-web/docs/architecture/exchange/) | Export, plan, check, preview and import, and the kinds of plans |
+| [How it's checked](/capybara-web/docs/architecture/checks/) | Tests, the specification, simulated sessions and rides, the second calculator |

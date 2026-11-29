@@ -1,0 +1,25 @@
+---
+title: Sessions and sensors
+description: The training session, the shared stopwatch, and a ride from sensor to recording.
+spec: Riding on the trainer
+---
+
+import RidePath from '../../../components/architecture/RidePath.astro';
+
+<p class="lede">A training session runs through a few package types that decide every step. The screens and the sensor hub only call them.</p>
+
+## One stopwatch for all days
+
+There is one stopwatch slot, shared by every training day. Before a screen clears or overwrites it, it checks that the stopwatch belongs to its own day. Otherwise finishing one session could erase the time of another on the same date. The rules live in `WorkoutStopwatchSlot`; `SessionCoordinator`, `StrengthSessionFlow` and `RideRecordingFlow` are the only code that writes the slot.
+
+Logging a set, detecting a personal record, finishing, reopening and skipping are mutations of `SessionLogStore`. Because none of this sits in a view, a test can play a whole session, tap by tap, through the same code the app runs.
+
+## A ride, from sensor to file
+
+<RidePath />
+
+- The app uses the standard Bluetooth services for power, cadence, heart rate and smart trainers, so it works with any device that offers them.
+- The recorder is driven by the ride's elapsed time, not by a timer. A late tick fills the seconds it missed, a doubled tick records nothing twice, and seconds after a long gap stay empty instead of repeating an old value.
+- The sensor hub keeps going with the screen locked. If iOS ends the app during a ride, Bluetooth relaunches it, and the launch picks the ride up where it was.
+- In ERG mode the trainer holds the planned watts. The pedals measure a little differently from the trainer, so the target sent to the trainer is nudged slowly until the pedals show the plan.
+- A virtual trainer that behaves like a real one (control has to be requested, the brake lags, the flywheel coasts) rides whole rides in tests in milliseconds.

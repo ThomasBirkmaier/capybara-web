@@ -128,6 +128,7 @@ h1#_top{font-weight:300;letter-spacing:-.028em;text-wrap:balance}
 .sl-markdown-content th{font-family:var(--__sl-font-mono);font-weight:400;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cap-muted);background:none;border:0;border-bottom:1px solid var(--cap-fg);padding:8px 14px 8px 0;text-align:left}
 .sl-markdown-content td{border:0;border-bottom:1px solid var(--cap-line);padding:10px 14px 10px 0;background:none!important}
 .sl-markdown-content td:first-child{font-weight:500}
+.sl-markdown-content td code{overflow-wrap:anywhere}
 
 /* asides: a raised box with a lilac (or warm) left rule and a mono label */
 .starlight-aside{border:1px solid var(--cap-line);border-inline-start:1px solid var(--cap-accent);background:var(--cap-raise);padding:14px 18px}
@@ -157,6 +158,34 @@ h1#_top{font-weight:300;letter-spacing:-.028em;text-wrap:balance}
 .cap-stats b{font-size:1.9rem;font-weight:300;letter-spacing:-.025em;line-height:1;font-variant-numeric:tabular-nums}
 .cap-stats span{font-family:var(--__sl-font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-muted)}
 @media (max-width:40rem){.cap-stats{grid-template-columns:1fr 1fr}.cap-stats div:nth-child(2){border-right:0}.cap-stats div:nth-child(3){padding-left:0}}
+
+/* architecture figures: framed like the product page's Fig. 2, cross marks on two corners */
+.sl-markdown-content .cap-fig{margin-top:1.75rem;border:1px solid var(--cap-line);background:var(--cap-raise);position:relative}
+.cap-fig::before,.cap-fig::after{content:"";position:absolute;width:9px;height:9px;background:linear-gradient(var(--cap-fg),var(--cap-fg)) center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) center/1px 9px no-repeat;opacity:.55}
+.cap-fig::before{left:-5px;top:-5px}.cap-fig::after{right:-5px;bottom:-5px}
+.cap-fig-scroll{overflow-x:auto;padding:12px}
+.cap-fig svg{display:block;width:100%;min-width:600px;height:auto;margin:0}
+.cap-fig figcaption{border-top:1px solid var(--cap-line);padding:10px 14px;margin:0;font-size:13.5px;color:var(--cap-muted);display:flex;gap:6px 14px;flex-wrap:wrap;align-items:baseline}
+.cap-fig figcaption *{margin:0}
+.cap-fig figcaption b{font-family:var(--__sl-font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-fg);font-weight:400}
+.cap-fig .key{display:inline-flex;gap:6px;align-items:center;font-size:12.5px}
+.cap-fig .key i{display:inline-block;width:14px;height:10px;border:1px solid var(--cap-line);background:var(--cap-bg)}
+.cap-fig .key i.a{border-color:var(--cap-accent);background:var(--cap-tint)}
+.cap-fig .key i.d{border-style:dashed;border-color:var(--cap-muted);background:none}
+.cap-fig .bx{fill:var(--cap-bg);stroke:var(--cap-line);stroke-width:1}
+.cap-fig .bx.a{fill:var(--cap-tint);stroke:var(--cap-accent)}
+.cap-fig .bx.d{fill:none;stroke:var(--cap-muted);stroke-dasharray:3 3}
+.cap-fig .bx.f{fill:none;stroke:var(--cap-fg);stroke-opacity:.45}
+.cap-fig .cell{fill:var(--cap-raise);stroke:var(--cap-line)}
+.cap-fig .t{fill:var(--cap-fg);font-family:var(--__sl-font);font-size:14px;font-weight:500}
+.cap-fig .s{fill:var(--cap-muted);font-family:var(--__sl-font);font-size:12px}
+.cap-fig .c{fill:var(--cap-fg);font-family:var(--__sl-font);font-size:11.5px}
+.cap-fig .l{fill:var(--cap-muted);font-family:var(--__sl-font-mono);font-size:9px;letter-spacing:.14em}
+.cap-fig .l.a{fill:var(--cap-accent)}
+.cap-fig .ln{stroke:var(--cap-fg);stroke-opacity:.55;fill:none;stroke-width:1}
+.cap-fig .ln.a{stroke:var(--cap-accent);stroke-opacity:1}
+.cap-fig .ah{fill:var(--cap-fg);fill-opacity:.7}
+.cap-fig .ah.a{fill:var(--cap-accent);fill-opacity:1}
 
 /* pagination and footer */
 .pagination-links a{border-radius:0;box-shadow:none;border:1px solid var(--cap-line);background:none}

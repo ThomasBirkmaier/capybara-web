@@ -1,0 +1,38 @@
+---
+// The ten stored models and how they hang together. Drawn with the docs' theme tokens.
+---
+<figure class="cap-fig">
+  <div class="cap-fig-scroll">
+<svg viewBox="0 0 800 330" role="img" focusable="false" aria-labelledby="f2t">
+  <title id="f2t">The stored models: an athlete profile owns training blocks, which hold cycles, days, planned exercises and logged sets; it also owns exercise categories with their exercises, which planned exercises refer to, and the 1RM snapshots. Imported activities stand on their own.</title>
+  <defs>
+    <marker id="dr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="ah"/></marker>
+    <marker id="dra" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="ah a"/></marker>
+  </defs>
+  <text class="l a" x="196" y="28">THE PLAN AND ITS LOG</text>
+  <rect class="bx" x="16" y="40" width="140" height="62"/><text class="t" x="28" y="66">Athlete profile</text><text class="s" x="28" y="85">you, or a coached athlete</text>
+  <rect class="bx a" x="196" y="40" width="120" height="62"/><text class="t" x="208" y="66">Block</text><text class="s" x="208" y="85">weeks, deload</text>
+  <rect class="bx a" x="336" y="40" width="120" height="62"/><text class="t" x="348" y="66">Cycle</text><text class="s" x="348" y="85">repeats its days</text>
+  <rect class="bx a" x="476" y="40" width="120" height="62"/><text class="t" x="488" y="66">Day</text><text class="s" x="488" y="85">dated, with status</text>
+  <rect class="bx a" x="616" y="40" width="168" height="62"/><text class="t" x="628" y="66">Planned exercise</text><text class="s" x="628" y="85">sets, reps, RPE target</text>
+  <rect class="bx a" x="616" y="150" width="168" height="62"/><text class="t" x="628" y="176">Logged set</text><text class="s" x="628" y="195">what was lifted</text>
+  <path class="ln" d="M156 60H192" marker-end="url(#dr)"/>
+  <path class="ln" d="M316 60H332" marker-end="url(#dr)"/>
+  <path class="ln" d="M456 60H472" marker-end="url(#dr)"/>
+  <path class="ln" d="M596 60H612" marker-end="url(#dr)"/>
+  <path class="ln" d="M700 102V146" marker-end="url(#dr)"/>
+  <text class="l" x="336" y="138">LIBRARY</text>
+  <rect class="bx" x="336" y="150" width="120" height="62"/><text class="t" x="348" y="176">Category</text><text class="s" x="348" y="195">two levels</text>
+  <rect class="bx" x="476" y="150" width="120" height="62"/><text class="t" x="488" y="176">Exercise</text><text class="s" x="488" y="195">lift, variation …</text>
+  <path class="ln" d="M86 102V181H332" marker-end="url(#dr)"/>
+  <path class="ln" d="M456 181H472" marker-end="url(#dr)"/>
+  <path class="ln a" stroke-dasharray="3 3" d="M596 166H606V92H612" marker-end="url(#dra)"/>
+  <text class="l" x="196" y="248">HISTORY</text>
+  <rect class="bx" x="196" y="260" width="200" height="56"/><text class="t" x="208" y="284">1RM snapshot</text><text class="s" x="208" y="302">valid from a date until the next</text>
+  <path class="ln" d="M56 102V288H192" marker-end="url(#dr)"/>
+  <rect class="bx d" x="584" y="260" width="200" height="56"/><text class="t" x="596" y="284">Imported activity</text><text class="s" x="596" y="302">a ride or other sport from a file</text>
+  <text class="s" x="616" y="240">on its own, outside any plan</text>
+</svg>
+  </div>
+  <figcaption><b>Fig. 2</b>The stored models<span class="key"><i class="a"></i>plan and log</span><span class="key"><i></i>owned by the profile</span><span class="key"><i class="d"></i>stands alone</span></figcaption>
+</figure>
