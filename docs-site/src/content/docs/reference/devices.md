@@ -1,10 +1,10 @@
 ---
 title: Compatible devices
-description: Which trainers, power meters and heart-rate straps work with Capybara, and which files it reads and writes.
+description: Which trainers, power meters, heart-rate straps and bike computers work with Capybara, and which files it reads and writes.
 spec: Riding on the trainer
 ---
 
-<p class="lede">Capybara talks to sensors through the open Bluetooth standards, not through one maker's protocol. Any device that speaks them should work. The devices below are the ones it has been ridden with.</p>
+<p class="lede">Capybara talks to sensors through the open Bluetooth standards, not through one maker's protocol. Any device that speaks them should work. The devices below are the ones it has been ridden with. The one exception is the Garmin Edge: its rides come in through Garmin's own protocol.</p>
 
 ## Tested with
 
@@ -36,10 +36,21 @@ That covers most current smart trainers, power pedals and cranks, and heart-rate
 
 Many sensors allow only one Bluetooth connection. Close other apps that use them before a ride, and don't let a watch hold the heart-rate strap. The power meter and the trainer fill in for each other: when the power meter goes quiet, power and cadence come from the trainer. See [Ride on a smart trainer](/capybara-web/docs/train/ride/).
 
+## Bike computer
+
+| Device | What the app uses |
+| --- | --- |
+| Garmin Edge 840 | The rides on the Edge, read over Bluetooth: every activity file, also the ones Garmin Connect already synced. The app only reads; nothing on the Edge changes. |
+
+Garmin has no public way for an app to read an Edge's files, so Capybara speaks Garmin's own Bluetooth file protocol (Multi-Link and GFDI) as the open-source Gadgetbridge project documents it. Other Garmin bike computers speak the same protocol and should work, but only the Edge 840 has been tried. A Garmin firmware update can change the protocol; the app then says so instead of guessing.
+
+The Edge stays paired with Garmin Connect. Capybara uses the connection Garmin Connect holds, and takes the Edge's file channel over while it loads. See [Import rides and history](/capybara-web/docs/train/import/).
+
 ## Files
 
 | Direction | Format | From or to |
 | --- | --- | --- |
+| In | FIT | Straight from a paired Garmin Edge over Bluetooth |
 | In | FIT, GPX, TCX, also gzipped | Files from any bike computer, watch or app that exports them, or a whole Strava archive. See [Import rides and history](/capybara-web/docs/train/import/). |
 | Out | FIT | A finished ride or strength day through the share sheet, for example to Strava |
 
