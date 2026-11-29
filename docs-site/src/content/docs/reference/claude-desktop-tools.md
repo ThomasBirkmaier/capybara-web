@@ -1,10 +1,31 @@
 ---
 title: Claude Desktop tools
-description: What each tool of the Claude Desktop extension does.
+description: What each tool of the Capybara extension for Claude Desktop answers.
+spec: MCP server for Claude Desktop
 ---
 
-<p class="lede">What each tool of the Claude Desktop extension does.</p>
+<p class="lede">The extension's tools, as Claude sees them. Every tool except the first three takes an optional athlete, for coached athletes.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
-:::
+| Tool | Answers with |
+| --- | --- |
+| `planning_guide` | The planning guide, or one of its topics |
+| `format_doc` | A format description, or one section of it |
+| `list_athletes` | Your own profile and every coached athlete |
+| `export_status` | When the app last exported, and the plans waiting, imported or rejected |
+| `profile` | 1RMs and their estimates, power profile, load curves, blocks, recent rides |
+| `focus` | The focus in force and where you stand against it |
+| `week_details` | One week with its days, exercises and rides |
+| `ride_templates` | The interval library |
+| `list_exercises` | The exercise library with factors and 1RMs |
+| `exercise_history` | One exercise's sets and estimates over a period |
+| `weekly_series` | The weekly figures behind the statistics |
+| `training_load` | Load, fitness, fatigue and form for strength and bike |
+| `list_activities` | Imported activities, such as a Strava archive |
+| `list_blocks` | All blocks with their status |
+| `block_review` | Plan against actual for one block |
+| `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
+| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft |
+| `patch_plan` | Changes a draft in single places and checks it again |
+| `save_plan` | Saves a checked draft into `Plans/` |
+
+All answers are JSON and name the export they come from.
