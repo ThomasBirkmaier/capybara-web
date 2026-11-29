@@ -1,4 +1,4 @@
-/* Fig. 2 (how the estimates adapt) and the phones that rise from the ground. */
+/* Fig. 2 (how the estimates adapt) and the phones' fade-in. */
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const NS = 'http://www.w3.org/2000/svg';
@@ -76,22 +76,5 @@
 
   /* ---------- phones ---------- */
   const row = document.getElementById('phones');
-  if (row) {
-    const glass = [...row.querySelectorAll('.glass')], wide = matchMedia('(min-width: 900px)');
-    let queued = false;
-    function pose() {
-      queued = false;
-      if (!wide.matches || reduce.matches) { glass.forEach(g => g.style.transform = ''); return; }
-      const r = row.getBoundingClientRect(), vh = innerHeight;
-      const raw = Math.min(1, Math.max(0, (vh * .98 - r.top) / (vh * .62))), p = raw * raw * (3 - 2 * raw), q = 1 - p;
-      const mid = r.left + r.width / 2;
-      glass.forEach((g, i) => {
-        const b = g.parentElement.getBoundingClientRect(), dx = (mid - (b.left + b.width / 2)) * .5 * q, off = i - (glass.length - 1) / 2;
-        g.style.transform = `translate3d(${dx}px,${-q * 40 * i}px,${-q * 60 * i}px) rotateX(${q * 58}deg) rotateZ(${q * -38}deg) rotateY(${p * off * -7}deg)`;
-      });
-    }
-    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(pose); } };
-    addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); wide.addEventListener('change', ask);
-    pose();
-  }
+  if (row) new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { io.disconnect(); row.classList.add('in'); } }, { threshold: .18 }).observe(row);
 })();

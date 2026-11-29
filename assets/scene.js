@@ -190,6 +190,7 @@
   const cam = { yaw: 45, zoom: 1, ax: steps[0].at[0], az: steps[0].at[2] };
   let cy = 1, sy = 0, sp = 0, cp = 1, sc = 1, ox = 0, oy = 0;
   let mx = 0, my = 0, pmx = 0, pmy = 0;
+  const mag = { x: 0, y: 0, tx: 0, ty: 0, live: false };
 
   function setCam(t) {
     const yaw = (cam.yaw + (reduce.matches ? 0 : Math.sin(t * 0.22) * 2.2) + pmx * 5) * D2R;
@@ -197,7 +198,7 @@
     cy = Math.cos(yaw); sy = Math.sin(yaw); sp = Math.sin(pitch); cp = Math.cos(pitch);
     const base = wide ? Math.min(W * 0.55 / 25, H / 19.5) : Math.min(W / 25.5, H / 17.5);
     sc = base * cam.zoom;
-    ox = wide ? W * 0.69 : W * 0.5; oy = wide ? H * 0.52 : H * 0.53;
+    ox = wide ? W * 0.69 : W * 0.5; oy = wide ? H * 0.5 : H * 0.53;
   }
   function P(p) {
     const x = p[0] - cam.ax, z = p[2] - cam.az;
@@ -222,16 +223,31 @@
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
 
     // ground lattice, with a slow ripple leaving the phone
+    // A magnet bends it: the pointer where there is one, otherwise a slow orbit around the phone.
+    const N = 17, near = new Map(), R = wide ? 150 : 96;
+    if (!mag.live) { const o = P([Math.cos(t * 0.31) * 6.5, 0, Math.sin(t * 0.23) * 6.5]); mag.tx = o[0]; mag.ty = o[1]; }
+    const force = reduce.matches ? 0 : mag.live ? 1 : 0.7;
     ctx.fillStyle = col.fg;
-    const N = 17;
     for (let i = -N; i <= N; i++) for (let j = -N; j <= N; j++) {
       const d = Math.hypot(i, j); if (d > N) continue;
       const p = P([i, 0, j]);
       if (p[0] < -4 || p[0] > W + 4 || p[1] < -4 || p[1] > H + 4) continue;
       const fall = Math.pow(1 - d / N, 1.3);
       const wave = reduce.matches ? 0.75 : 0.62 + 0.38 * Math.sin(d * 0.75 - t * 1.1);
+      const dx = mag.x - p[0], dy = mag.y - p[1], dm = Math.hypot(dx, dy);
+      if (force && dm < R) {
+        const f = (1 - dm / R) ** 2 * force, x = p[0] + dx * f * 0.42, y = p[1] + dy * f * 0.42;
+        near.set(i * 64 + j, [x, y, f * Math.min(1, fall * 3)]);
+        continue;
+      }
       ctx.globalAlpha = 0.5 * fall * wave;
       ctx.fillRect(p[0] - 0.6, p[1] - 0.6, 1.2, 1.2);
+    }
+    // the dots inside the magnet's reach are pulled toward it and tie into a mesh
+    ctx.strokeStyle = ctx.fillStyle = col.accent; ctx.lineWidth = 0.8;
+    for (const [k, a] of near) {
+      for (const o of [1, 64]) { const b = near.get(k + o); if (!b) continue; ctx.globalAlpha = Math.min(a[2], b[2]) * 1.5 + 0.04; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); }
+      const s = 1.3 + a[2] * 2.2; ctx.globalAlpha = 0.3 + a[2] * 0.7; ctx.beginPath(); ctx.arc(a[0], a[1], s / 2, 0, 7); ctx.fill();
     }
     // crosshair through the phone and the device boundary
     stroke([P([-N, 0, 0]), P([N, 0, 0])], col.fg, 0.1);
@@ -347,6 +363,7 @@
     cam.yaw += (s.yaw - cam.yaw) * k; cam.zoom += (s.zoom - cam.zoom) * k;
     cam.ax += (s.at[0] - cam.ax) * k; cam.az += (s.at[2] - cam.az) * k;
     pmx += (mx - pmx) * k; pmy += (my - pmy) * k;
+    const km = 1 - Math.exp(-dt * (mag.live ? 9 : 2.5)); mag.x += (mag.tx - mag.x) * km; mag.y += (mag.ty - mag.y) * km;
     for (const n of nodes) { const goal = n === sel ? 1 : s.on.includes(n.group) ? (sel ? 0.55 : s.level || 1) : 0.14; n.a += (goal - n.a) * (reduce.matches ? 1 : 1 - Math.exp(-dt * 5)); }
     draw((now - t0) / 1000);
     if (running && !reduce.matches) raf = requestAnimationFrame(frame);
@@ -400,7 +417,13 @@
   new IntersectionObserver(es => { running = es[0].isIntersecting && !document.hidden; kick(); }).observe(stage);
   document.addEventListener('visibilitychange', () => { running = !document.hidden; last = performance.now(); kick(); });
   addEventListener('scroll', pick, { passive: true });
-  addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; } }, { passive: true });
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5;
+    const r = stage.getBoundingClientRect(); mag.tx = e.clientX - r.left; mag.ty = e.clientY - r.top;
+    mag.live = mag.tx >= 0 && mag.tx <= r.width && mag.ty >= 0 && mag.ty <= r.height;
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { mag.live = false; });
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { readTheme(); kick(); });
   new MutationObserver(() => { readTheme(); kick(); }).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
   reduce.addEventListener('change', kick);
