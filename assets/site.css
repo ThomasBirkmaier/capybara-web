@@ -86,18 +86,19 @@ ol.list span{color:var(--fg)}
 
 /* screens */
 .sec{padding:88px 24px;display:grid;gap:40px}
-.shots{grid-template-columns:minmax(0,1fr) auto;align-items:start}
-.shots .phones{max-width:100%}
 .head{display:grid;gap:16px}
-.phones{display:flex;gap:28px;overflow-x:auto;padding:8px 20px 20px;scroll-snap-type:x proximity;perspective:1600px}
-.phone{flex:0 0 auto;width:236px;scroll-snap-align:center;display:grid;gap:14px}
-.phone{margin:0}
-.glass{border:1px solid var(--fg);border-radius:38px;padding:7px;background:var(--raise);transform:rotateY(-13deg) rotateX(5deg);transform-origin:50% 60%;transition:transform .7s cubic-bezier(.22,1,.36,1)}
-.phone:hover .glass{transform:none}
-.glass img{display:block;width:100%;height:auto;border-radius:31px}
+/* phones: they rise from the scene's isometric pose as the section scrolls in */
+.phones{display:flex;justify-content:center;gap:clamp(16px,3vw,44px);padding:36px 8px 8px;perspective:1900px;perspective-origin:50% 30%}
+.phone{flex:0 1 224px;min-width:0;margin:0;display:grid;gap:26px;align-content:start;position:relative}
+.glass{border:1px solid var(--fg);border-radius:13.5% / 6.2%;padding:3%;background:var(--raise);transform-origin:50% 100%;will-change:transform;transition:translate .5s cubic-bezier(.22,1,.36,1)}
+.phone:hover .glass{translate:0 -10px}
+.glass img{display:block;width:100%;height:auto;border-radius:11.5% / 5.3%}
 .glass img.dk{display:none}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .glass img.dk{display:block}:root:not([data-theme="light"]) .glass img.lt{display:none}}
 :root[data-theme="dark"] .glass img.dk{display:block}:root[data-theme="dark"] .glass img.lt{display:none}
+/* the dashed footprint each phone stands on, like the device boundary in the scene */
+.phone::after{content:"";position:absolute;left:-6%;right:-6%;top:calc(100% - 4.4rem);height:26px;border:1px dashed var(--line);border-radius:50%;pointer-events:none}
+.cap{position:relative;z-index:1;text-align:center}
 .cap{font-size:14px;color:var(--muted)}
 .cap b{color:var(--fg);font-weight:500}
 
@@ -120,9 +121,12 @@ footer nav{display:flex;gap:20px}
   .step::before{display:none}
   .step,.step.hero{min-height:0;width:auto;padding:44px 20px 64px}
   .step.hero{padding-top:32px}
+  .phones{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;padding:16px 20px 20px;margin-inline:-20px;perspective:none}
+  .phone{flex:0 0 62%;scroll-snap-align:center}
+  .lab-grid{grid-template-columns:1fr}.panel+.panel{border-left:0;border-top:1px solid var(--line)}
   .top{padding:14px 20px}.top nav{gap:14px}.top nav a[href^="#"]{display:none}.sec{padding:60px 20px}
   .trio{grid-template-columns:1fr}.trio div{border-right:0;border-bottom:1px solid var(--line);padding:18px 0}
-  .two,.end,.shots{grid-template-columns:minmax(0,1fr);gap:24px}
+  .two,.end,.learn{grid-template-columns:minmax(0,1fr);gap:24px}
   footer{padding:20px}
 }
 @media (prefers-reduced-motion: reduce){.h1w,.pitch{animation:none}.glass,.step{transition:none}}
@@ -133,3 +137,22 @@ footer nav{display:flex;gap:20px}
 .doc h1{font-size:clamp(2rem,4vw,3rem)}
 .doc h2{font-size:1.25rem;font-weight:500;letter-spacing:-.01em;margin-top:22px}
 .doc a{color:var(--accent)}
+
+/* adapts to you */
+.learn{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.small{font-size:15px}
+.lab{margin:0;border:1px solid var(--line);background:var(--raise);display:grid;min-width:0}
+.lab-top{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.lab-grid{display:grid;grid-template-columns:1fr 1fr}
+.panel{padding:16px;display:grid;gap:6px;min-width:0}
+.panel+.panel{border-left:1px solid var(--line)}
+.read{font-size:1.5rem;font-weight:300;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums;max-width:none}
+.read b{font-weight:400}
+.read span{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.lab svg{display:block;width:100%;height:auto;overflow:visible}
+.lab text{font-family:var(--mono);font-size:8px;fill:var(--muted)}
+.scrub{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;padding:14px 16px 16px;border-top:1px solid var(--line)}
+.scrub output{font-variant-numeric:tabular-nums;font-weight:500}
+.scrub input{grid-column:1/-1;width:100%;margin:0;appearance:none;-webkit-appearance:none;height:22px;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat;cursor:ew-resize}
+.scrub input::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;border:1px solid var(--fg);background:var(--accent);border-radius:0;transform:rotate(45deg)}
+.scrub input::-moz-range-thumb{width:11px;height:11px;border:1px solid var(--fg);background:var(--accent);border-radius:0;transform:rotate(45deg)}
