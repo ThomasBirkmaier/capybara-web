@@ -87,7 +87,7 @@ ol.list span{color:var(--fg)}
 /* phones: a plain row that fades in when the section scrolls into view */
 .phones{display:flex;justify-content:center;gap:clamp(16px,3vw,44px);padding:36px 8px 8px}
 .phone{flex:0 1 224px;min-width:0;margin:0;display:grid;gap:26px;align-content:start;position:relative}
-.glass{border:1px solid var(--fg);border-radius:13.5% / 6.2%;padding:3%;background:var(--raise);transition:translate .5s cubic-bezier(.22,1,.36,1)}
+.glass{border:1px solid var(--line);border-radius:13.5% / 6.2%;padding:3%;background:var(--raise);transition:translate .5s cubic-bezier(.22,1,.36,1)}
 .js .phones .phone{opacity:0;translate:0 22px;transition:opacity .8s ease,translate .8s cubic-bezier(.22,1,.36,1)}
 .js .phones.in .phone{opacity:1;translate:none}
 .phone:nth-child(2){transition-delay:.09s}.phone:nth-child(3){transition-delay:.18s}.phone:nth-child(4){transition-delay:.27s}
