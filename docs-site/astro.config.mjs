@@ -18,6 +18,7 @@ export default defineConfig({
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
         PageSidebar: './src/components/PageSidebar.astro',
+        PageFrame: './src/components/PageFrame.astro',
         Footer: './src/components/Footer.astro',
       },
       lastUpdated: true,
