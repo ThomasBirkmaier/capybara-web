@@ -74,6 +74,11 @@ mobile-starlight-toc nav{left:calc(var(--cap-fl) + 1px)!important;right:calc(var
   .sidebar-pane{border-inline-end:1px solid var(--cap-line)}
 }
 header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);padding-block:0}
+/* the header sits inside the frame, so the page scrolled visibly through the gutters beside it, and
+   iOS Safari, finding no full-width bar at the top, showed it under the status bar too. One opaque
+   full-width layer behind the header covers both, and Safari takes its colour for the status bar.
+   It must stay hit-testable (no pointer-events:none): Safari finds the bar by hit-testing the top edge. */
+.page::before{content:"";position:fixed;top:0;left:0;right:0;height:var(--sl-nav-height);background:var(--cap-bg);z-index:calc(var(--sl-z-index-navbar, 10) - 1)}
 /* the header measures exactly like the product page's: 66px plus its rule, 24px inside the frame,
    58px and 20px below 900px, so the line and the brand don't move when switching pages */
 :root{--sl-nav-pad-x:24px}
