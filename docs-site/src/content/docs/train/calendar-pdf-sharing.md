@@ -1,10 +1,25 @@
 ---
 title: Calendar, PDF and sharing
-description: Training days in your calendar, a block as a PDF.
+description: Training days in your calendar, a block as a PDF, a ride to Strava.
+spec: Calendar
 ---
 
-<p class="lede">Training days in your calendar, a block as a PDF.</p>
+<p class="lede">Every way out of the app starts with a tap of yours.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
-:::
+## Calendar
+
+**Add to Calendar** on a day, or **Add week to calendar**, puts training days into a calendar you pick, at a time with travel time around it, or as all-day entries.
+
+The app keeps the entries in step: a moved day moves its entry, a skipped day is marked, and a finished day gets its real time and a list of what you did.
+
+## PDF
+
+**Share as PDF** on a block makes a block report with each planned and done set and each day's key figures. A weekly sheet prints the sets of a week to fill in by hand in the gym. Claude can read a photo of the filled sheet back into the app.
+
+## Strava and images
+
+| From | Tap | You get |
+| --- | --- | --- |
+| A ride | **Send to Strava** | A FIT file through the share sheet |
+| A ride | **As image** or **Save to Photos** | The ride's summary as a picture |
+| A strength day | **Send to Strava** | A FIT workout with every done set |

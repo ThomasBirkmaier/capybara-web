@@ -1,10 +1,16 @@
 ---
 title: Your first block
-description: Plan a first block and log a session.
+description: The app starts with a block ready to train. Here is how to make it yours.
 ---
 
-<p class="lede">Plan a first block and log a session.</p>
+<p class="lede">On first launch, Capybara creates a full-body starter block, so there is something to train right away.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
+1. Set your 1RMs for squat, bench press and deadlift under Settings, so the suggested weights fit you.
+2. On **Today**, open the first day and train it. See [Train a strength day](/capybara-web/docs/train/strength-day/).
+3. When you're ready for your own plan, make one on the **Plan** tab. See [Plan a block](/capybara-web/docs/train/plan-a-block/).
+
+If you ride, pair your trainer and sensors first. See [Ride on a smart trainer](/capybara-web/docs/train/ride/).
+
+:::note[Plan with Claude]
+Claude can plan the whole block with you from your training data. See [How planning with Claude works](/capybara-web/docs/claude/).
 :::

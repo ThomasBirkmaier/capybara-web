@@ -1,10 +1,41 @@
 ---
 title: Train a strength day
-description: Log set by set, with loads from your 1RM and target RPE.
+description: Log set by set, with weights from your 1RM and target RPE.
+spec: Strength session
 ---
 
-<p class="lede">Log set by set, with loads from your 1RM and target RPE.</p>
+<p class="lede">Each set is filled in from the plan before you start. You only change what differs and log it.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
+## Log your sets
+
+1. On **Today**, tap the day and **Start training**. The stopwatch starts, or with your first logged set.
+2. For a main lift or a variation, the app suggests a weight range from your 1RM, the planned reps and the target RPE.
+3. Change weight, reps or RPE with the wheels if they differ, then log the set. Under each set you see what you did in the same set last week.
+4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Add or take 15 seconds, or skip it.
+5. After the last set, the app offers to **Finish**.
+
+A summary follows: the first main lift's top set and its estimated 1RM, whether the plan was met, the time and your hard sets.
+
+## Change things in the gym
+
+| You want to | Do this |
+| --- | --- |
+| Do a different exercise | **Replace exercise…** before its first set |
+| Do one more exercise | **Add exercise**, it goes last |
+| Leave an exercise out | **Skip exercise**, sets already logged stay |
+| Do one more set | **Add set** copies the one before |
+| Fix a logged set | **Reopen set** |
+
+## New records
+
+When a set gives an estimated 1RM at least one step above your current 1RM, the app announces a new record. It counts only sets of up to 8 reps at RPE 7 or harder, once per exercise and session.
+
+## When things go differently
+
+- **Skip** a day you won't train. Sets already logged stay.
+- **Reset session** puts a started day back to its plan.
+- **Reopen** a finished day to correct it.
+
+:::note[The stopwatch]
+A session you forget pauses at its last logged set. Starting another day keeps this day's time, and it comes back when you go on. The app never invents time.
 :::

@@ -1,10 +1,26 @@
 ---
 title: Review your progress
-description: 1RM trends, blocks, training load and your power profile.
+description: 1RM trends, blocks, training time, training load and focus.
+spec: Progress and statistics
 ---
 
-<p class="lede">1RM trends, blocks, training load and your power profile.</p>
+<p class="lede">The Progress tab shows where you stand. A block's statistics show how it went.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
-:::
+## Progress tab
+
+- **Lifts**: each main lift's running 1RM estimate, with a calm trend line and a band for the day-to-day spread. A lift counts as rising or falling only when it moved by at least 2 % in six weeks and more than its own spread.
+- **Focus**: for each main lift the estimate now, the best of the last six weeks and the best ever; for the bike the FTP estimate, the 20-minute bests and the weekly target.
+- **Load**: [training load](/capybara-web/docs/numbers/training-load/) across lifting and riding, with fitness, fatigue and form.
+- **Training time** per week, month and year, split by strength and rides and by easy, middle and hard.
+
+## A block's statistics
+
+Open a block on the **Plan** tab and its statistics:
+
+| View | Shows |
+| --- | --- |
+| Plan vs. actual | The share of planned sets done, whether reps and RPE matched the plan, and extra work |
+| Distribution | Tonnage, strain and hard sets per muscle group |
+| 1RM | Each main lift's estimate over the block |
+
+A finished block also gets a review: how each main lift's estimated 1RM changed, top sets that beat earlier blocks, the effect of the deload, and the block's rides.

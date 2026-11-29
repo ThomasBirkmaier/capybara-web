@@ -1,10 +1,44 @@
 ---
 title: Plan a block
 description: Blocks, weeks, days and exercises, with progression and deloads.
+spec: Block planning
 ---
 
-<p class="lede">Blocks, weeks, days and exercises, with progression and deloads.</p>
+<p class="lede">A block is a training plan over several weeks. You plan the first week, and the app builds the rest from it.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
+A block holds weeks, each week holds training days, and each strength day holds exercises with their sets. A day can also be a ride.
+
+## Plan the first week
+
+1. On the **Plan** tab, tap **New block**.
+2. Name it, pick the start date and the weekdays you train. The app puts one empty day on each of them.
+3. Add exercises to each day and set their sets with the wheels: number of sets, reps, target RPE, weight or hold time.
+
+Mark a set as AMRAP to do as many reps as you can. It shows as "reps+".
+
+## Create the other weeks
+
+Tap **Create weeks**. Each later week is one progression step harder than the one before:
+
+| Exercise | Gets harder by |
+| --- | --- |
+| Main lifts and variations | A higher target RPE |
+| Accessories | More weight, reps or sets, as the block says |
+
+Mark any week as **Deload**. It gets fewer sets, a lower target RPE and, if you choose, lighter weights. **Add week** appends one more week.
+
+When you change an exercise on a day, the app offers to make the same change in every later week that isn't trained yet.
+
+## Start the block
+
+A new block stays a draft and never starts by itself. Tap **Schedule block**, and it starts on its first day. While nothing of it is trained, **Back to draft** takes it back.
+
+A block closes by itself once every day is trained or skipped. **Close block** and **Reopen block** do it by hand.
+
+## Next time
+
+**Repeat block** makes a new block from a finished one, with the same days, rides and deloads, and weights that start from what you reached.
+
+:::note[Good to know]
+The week plan flags a strength day that falls on the same day as a hard ride.
 :::

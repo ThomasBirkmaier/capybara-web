@@ -1,10 +1,15 @@
 ---
 title: Coach a second athlete
 description: Plan for someone else on the same phone.
+spec: Athletes and coach notes
 ---
 
-<p class="lede">Plan for someone else on the same phone.</p>
+<p class="lede">Capybara keeps your own profile and any number of coached athletes, each with their own blocks, exercises and records.</p>
 
-:::note[Being written]
-This page is part of the outline and gets its text in the next step.
-:::
+1. On the **Plan** tab, open **Coached athletes** and add one, for example Anna.
+2. Plan and log her blocks from her screen, as you do your own.
+3. To plan with Claude, use **Share for Claude…** in her menu, or let the Claude Desktop extension read her folder under `Athletes/Anna/`.
+
+Her training stays apart from yours: her own exports, plans, coach notes and PDF colour. Imported activities count only for your own profile.
+
+Deleting a coached athlete deletes all of their data. Your own profile can't be deleted.
