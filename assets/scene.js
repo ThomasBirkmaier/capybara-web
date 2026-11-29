@@ -244,10 +244,10 @@
       ctx.fillRect(p[0] - 0.6, p[1] - 0.6, 1.2, 1.2);
     }
     // the dots inside the magnet's reach are pulled toward it and tie into a mesh
-    ctx.strokeStyle = ctx.fillStyle = col.accent; ctx.lineWidth = 0.8;
+    ctx.strokeStyle = ctx.fillStyle = col.accent; ctx.lineWidth = Math.max(0.5, 1 / DPR);
     for (const [k, a] of near) {
-      for (const o of [1, 64]) { const b = near.get(k + o); if (!b) continue; ctx.globalAlpha = Math.min(a[2], b[2]) * 1.5 + 0.04; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); }
-      const s = 1.3 + a[2] * 2.2; ctx.globalAlpha = 0.3 + a[2] * 0.7; ctx.beginPath(); ctx.arc(a[0], a[1], s / 2, 0, 7); ctx.fill();
+      for (const o of [1, 64]) { const b = near.get(k + o); if (!b) continue; ctx.globalAlpha = Math.min(1, Math.min(a[2], b[2]) * 1.6 + 0.05); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); }
+      const s = 1.3 + a[2] * 0.9; ctx.globalAlpha = 0.3 + a[2] * 0.7; ctx.beginPath(); ctx.arc(a[0], a[1], s / 2, 0, 7); ctx.fill();
     }
     // crosshair through the phone and the device boundary
     stroke([P([-N, 0, 0]), P([N, 0, 0])], col.fg, 0.1);
