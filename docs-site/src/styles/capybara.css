@@ -211,3 +211,17 @@ h1#_top{font-weight:300;letter-spacing:-.028em;text-wrap:balance}
 .cap-foot a{text-decoration:none;color:inherit}.cap-foot a:hover{color:var(--cap-fg)}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ReqSeq showcase: a framed panel with cross ticks on two corners, like the architecture figures */
+.cap-showcase{position:relative;border:1px solid var(--cap-line);padding:22px 24px;margin-top:1.75rem}
+.cap-showcase::before,.cap-showcase::after{content:"";position:absolute;width:9px;height:9px;background:linear-gradient(var(--cap-fg),var(--cap-fg)) center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) center/1px 9px no-repeat;opacity:.55}
+.cap-showcase::before{right:-5px;top:-5px}.cap-showcase::after{right:-5px;bottom:-5px}
+.sl-markdown-content .cap-showcase p{margin:0}
+.sl-markdown-content .cap-showcase p+p{margin-top:10px}
+.sl-markdown-content .cap-showcase p.cap-showcase-links{margin-top:16px}
+.cap-showcase .cap-showcase-label{font-family:var(--__sl-font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-accent)}
+.cap-showcase .cap-showcase-title{font-size:1.45rem;font-weight:300;letter-spacing:-.02em;line-height:1.2;color:var(--cap-fg)}
+.cap-showcase .cap-showcase-text{color:var(--cap-muted);max-width:38em}
+.cap-showcase .cap-showcase-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.cap-showcase-links a{color:var(--cap-fg);text-decoration:none;border-bottom:1px solid var(--cap-accent);padding-bottom:1px}
+.cap-showcase-links a:hover{color:var(--cap-accent)}
