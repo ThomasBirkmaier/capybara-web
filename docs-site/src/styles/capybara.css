@@ -80,7 +80,7 @@ header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);p
    in iOS Safari, under the status bar above it. One opaque full-width bar behind the header (a real
    element from PageFrame.astro, since Safari ignores pseudo-elements here) covers the gutters, and
    Safari takes its colour for the status bar. It must stay hit-testable (no pointer-events:none). */
-.cap-topbar{position:fixed;top:0;left:0;right:0;height:var(--sl-nav-height);background:linear-gradient(var(--cap-line),var(--cap-line)) var(--cap-fl) 0/1px 100% no-repeat,linear-gradient(var(--cap-line),var(--cap-line)) calc(100% - var(--cap-fl) - 1px) 0/1px 100% no-repeat,var(--cap-bg);z-index:calc(var(--sl-z-index-navbar, 10) - 1)}
+.cap-topbar{position:fixed;top:0;left:0;right:0;height:var(--sl-nav-height);background:linear-gradient(var(--cap-line),var(--cap-line)) var(--cap-fl) 0/1px 100% no-repeat,linear-gradient(var(--cap-line),var(--cap-line)) right var(--cap-fl) top 0/1px 100% no-repeat,var(--cap-bg);z-index:calc(var(--sl-z-index-navbar, 10) - 1)}
 /* the header measures exactly like the product page's: 66px plus its rule, 24px inside the frame,
    58px and 20px below 900px, so the line and the brand don't move when switching pages */
 :root{--sl-nav-pad-x:24px}
