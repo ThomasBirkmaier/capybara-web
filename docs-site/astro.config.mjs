@@ -23,7 +23,7 @@ export default defineConfig({
       lastUpdated: true,
       editLink: { baseUrl: 'https://github.com/ThomasBirkmaier/capybara-web/edit/main/docs-site/' },
       sidebar: [
-        { label: 'Start here', items: ['start', 'start/install', 'start/first-block', 'start/your-data'] },
+        { label: 'Start here', items: ['start', 'start/install', 'start/your-numbers', 'start/first-block', 'start/your-data'] },
         { label: 'Train', items: ['train/plan-a-block', 'train/strength-day', 'train/ride', 'train/progress', 'train/import', 'train/calendar-pdf-sharing', 'train/backup', 'train/second-athlete'] },
         { label: 'Plan with Claude', collapsed: true, items: ['claude', 'claude/folder', 'claude/desktop', 'claude/app', 'claude/plan-kinds', 'claude/coach-notes'] },
         { label: 'How the numbers work', collapsed: true, items: ['numbers/loads', 'numbers/one-rep-max', 'numbers/load-curve', 'numbers/training-load', 'numbers/power-profile', 'numbers/focus'] },

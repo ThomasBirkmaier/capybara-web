@@ -1,0 +1,47 @@
+---
+title: Set your starting numbers
+description: Enter your 1RMs and your power profile once, so weights and watts fit you from the first day.
+spec: 1RM and learning the athlete
+---
+
+<p class="lede">Weights come from your 1RM, ride targets from your FTP. Enter both once at the start. After that, the app keeps them current from your training.</p>
+
+## Your 1RMs
+
+1. Open the **Progress** tab and, under **History**, tap **1-rep maxes**.
+2. Tap a main lift, for example squat. A lift without a value shows **Not set**.
+3. Tap **Add 1RM**, enter your **One-rep max** and its **Effective date**, then **Save**.
+
+Do this for squat, bench press and deadlift. **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
+
+A new value applies from its date on. Past trainings keep the value that was valid then. The **Unit** (kilograms or pounds) and the **Weight step** are under Settings › **Training**.
+
+:::tip[Don't know your max?]
+Don't test it. Take a recent hard set, for example 100 kg for 5 reps at RPE 8, and read the 1RM off the [RPE table](/capybara-web/docs/numbers/loads/). A careful guess is enough. After a few training days, the app estimates your 1RM from your sets and offers it before a training with **Use estimate**. See [Your running 1RM](/capybara-web/docs/numbers/one-rep-max/).
+:::
+
+## Your power profile
+
+Only if you ride.
+
+1. On **Today**, tap the gear to open **Settings**, then tap **Power profile**.
+2. Enter all four values in watts, as in the table below. **Save** stays off until every one is filled.
+3. Optionally add your **Maximum heart rate** and your **Lactate threshold heart rate (LTHR)** for heart-rate zones.
+4. Set the **Test date** and tap **Save**.
+
+| Field | Means |
+| --- | --- |
+| Sprint power | Peak power, about 5 s |
+| Anaerobic capacity | Short, very hard efforts, about 1 min |
+| Maximal aerobic power (MAP) | The VO2max range, about 5 min |
+| Threshold power (FTP) | Power you hold for about 60 min |
+
+Take the values from a power test, for example from your training app. Rides before the test date keep the values of their time.
+
+:::tip[No test yet?]
+Import your past rides under Settings › **Import activities**. The power profile then shows **From your rides**: your best 20 minutes of the last 90 days give a lower bound for your FTP. With heart rate on enough steady rides, the app places it more closely and offers **Use … W as FTP**. See [FTP, MAP and LTHR](/capybara-web/docs/numbers/power-profile/).
+:::
+
+## Then
+
+Train your [first block](/capybara-web/docs/start/first-block/). For a second athlete you coach, their 1RMs sit with them on the **Plan** tab. See [Coach a second athlete](/capybara-web/docs/train/second-athlete/).
