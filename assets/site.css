@@ -42,7 +42,7 @@ p{margin:0;max-width:34em}
 /* story: pinned scene + steps */
 .story{display:grid}
 .stage{grid-area:1/1;position:sticky;top:0;height:100vh;height:100svh;min-height:420px;overflow:hidden}
-.stage canvas{display:block;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 22%,#000 46%);mask-image:linear-gradient(90deg,transparent 22%,#000 46%)}
+.stage canvas{display:block;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 14rem,#000 38rem);mask-image:linear-gradient(90deg,transparent 14rem,#000 38rem)}
 .legend{position:absolute;right:24px;bottom:20px;display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .legend i{display:inline-block;width:18px;height:1px;vertical-align:middle;margin-right:7px;background:var(--fg)}
 .legend .rq i{background:var(--accent)}.legend .au i{background:var(--warm)}
@@ -58,6 +58,11 @@ p{margin:0;max-width:34em}
 .pitch button:hover{color:var(--fg)}
 .steps{grid-area:1/1;position:relative;z-index:1;pointer-events:none}
 .step{min-height:92vh;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:72px 24px;width:min(100%,33rem);pointer-events:auto;transition:opacity .5s}
+/* a soft veil behind the text, so the scene never competes with it */
+.step{position:relative}
+.step::before{content:"";position:absolute;inset:0 -72px 0 0;z-index:-1;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,#000 76%,transparent),linear-gradient(180deg,transparent 4%,#000 22%,#000 78%,transparent 96%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,#000 76%,transparent),linear-gradient(180deg,transparent 4%,#000 22%,#000 78%,transparent 96%);mask-composite:intersect}
 .js .step{opacity:.3}.js .step.on{opacity:1}
 .step.hero{min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);justify-content:center;width:min(100%,37rem);padding-top:24px}
 .h1w{display:inline-block;animation:rise .9s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*70ms)}
@@ -112,6 +117,7 @@ footer nav{display:flex;gap:20px}
   .stage{height:44svh;min-height:300px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
   .legend{right:12px;bottom:8px;gap:12px;font-size:8.5px}.fig{display:none}
   .pitch{left:12px;right:12px;bottom:10px;width:auto;padding:12px 40px 14px 14px;gap:4px}.pitch .pt{font-size:1.05rem}.pitch .px{font-size:13.5px}
+  .step::before{display:none}
   .step,.step.hero{min-height:0;width:auto;padding:44px 20px 64px}
   .step.hero{padding-top:32px}
   .top{padding:14px 20px}.top nav{gap:14px}.top nav a[href^="#"]{display:none}.sec{padding:60px 20px}
