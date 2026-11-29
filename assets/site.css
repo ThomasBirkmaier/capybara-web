@@ -96,8 +96,6 @@ ol.list span{color:var(--fg)}
 .glass img.dk{display:none}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .glass img.dk{display:block}:root:not([data-theme="light"]) .glass img.lt{display:none}}
 :root[data-theme="dark"] .glass img.dk{display:block}:root[data-theme="dark"] .glass img.lt{display:none}
-/* the dashed footprint each phone stands on, like the device boundary in the scene */
-.phone::after{content:"";position:absolute;left:-6%;right:-6%;top:calc(100% - 4.4rem);height:26px;border:1px dashed var(--line);border-radius:50%;pointer-events:none}
 .cap{position:relative;z-index:1;text-align:center}
 .cap{font-size:14px;color:var(--muted)}
 .cap b{color:var(--fg);font-weight:500}
