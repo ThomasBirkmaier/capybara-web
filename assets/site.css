@@ -155,3 +155,9 @@ footer nav{display:flex;gap:20px}
 .scrub input{grid-column:1/-1;width:100%;margin:0;appearance:none;-webkit-appearance:none;height:22px;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat;cursor:ew-resize}
 .scrub input::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;border:1px solid var(--fg);background:var(--accent);border-radius:0;transform:rotate(45deg)}
 .scrub input::-moz-range-thumb{width:11px;height:11px;border:1px solid var(--fg);background:var(--accent);border-radius:0;transform:rotate(45deg)}
+/* narrow screens: these come last so they win over the rules above */
+@media (max-width:899px){
+  .learn{grid-template-columns:minmax(0,1fr);gap:28px}
+  .lab-grid{grid-template-columns:minmax(0,1fr)}
+  .panel+.panel{border-left:0;border-top:1px solid var(--line)}
+}
