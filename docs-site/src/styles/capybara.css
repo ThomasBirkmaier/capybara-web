@@ -56,7 +56,7 @@ body{-webkit-font-smoothing:antialiased;font-size:16px}
 
 /* the framed column: hairlines left and right with a 16px gutter, as on the product page, and
    cross ticks where the header's rule meets them */
-:root{--cap-fl:max(16px,(100vw - var(--cap-frame))/2)}
+:root{--cap-fl:max(16px,(var(--cap-vw,100vw) - var(--cap-frame))/2)}
 .page{max-width:var(--cap-frame);margin-inline:auto;position:relative}
 /* the two hairlines are one fixed layer above header and sidebar, placed by the same --cap-fl as
    they are, so an opaque sidebar or header can never paint over them at any width or zoom */
@@ -64,24 +64,28 @@ body::after{content:"";position:fixed;inset:0 var(--cap-fl);border-inline:1px so
 @media (max-width:calc(1280px + 32px)){.page{margin-inline:16px}}
 .page>header.header{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;overflow:visible}
 .page>header.header::before,.page>header.header::after{content:"";position:absolute;bottom:-5px;width:9px;height:9px;background:linear-gradient(var(--cap-fg),var(--cap-fg)) center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) center/1px 9px no-repeat;opacity:.55;pointer-events:none}
-.page>header.header::before{left:-6px}.page>header.header::after{right:-6px}
+.page>header.header::before{left:-5px}.page>header.header::after{right:-5px}
 mobile-starlight-toc nav{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;inset-inline:calc(var(--cap-fl) + 1px)!important}
 @media (min-width:50rem){
-  :root{--sl-nav-height:66px}
+  :root{--sl-nav-height:67px}
   :root{--sl-content-inline-start:calc(var(--sl-sidebar-width) + var(--cap-fl))}
   #starlight__sidebar,.sidebar-pane{left:calc(var(--cap-fl) + 1px)!important}
   .sidebar-pane{border-inline-end:1px solid var(--cap-line)}
 }
 header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);padding-block:0}
+/* the header measures exactly like the product page's: 66px plus its rule, 24px inside the frame,
+   58px and 20px below 900px, so the line and the brand don't move when switching pages */
+:root{--sl-nav-pad-x:24px}
+@media (max-width:899px){:root{--sl-nav-height:59px!important;--sl-nav-pad-x:20px}}
 
 /* header */
 .cap-header{display:flex;align-items:center;gap:16px;height:100%}
-.cap-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cap-fg);font-weight:500;letter-spacing:-.01em;flex:none}
-.cap-brand .mark{width:28px;height:28px;color:var(--cap-accent)}
+.cap-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cap-fg);font-size:17px;font-weight:500;letter-spacing:-.01em;flex:none}
+.cap-brand .mark{width:30px;height:30px;color:var(--cap-accent)}
 .cap-brand small{font-family:var(--__sl-font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-accent);padding-left:10px;border-left:1px solid var(--cap-line)}
 .cap-search{flex:1;display:flex;justify-content:flex-end}
 .cap-search site-search{width:100%;max-width:23rem}
-.cap-nav{display:none;gap:20px;font-size:14px;align-items:center}
+.cap-nav{display:none;gap:22px;font-size:14px;line-height:1.55;align-items:center}
 .cap-nav a{text-decoration:none;color:var(--cap-muted)}
 .cap-nav a:hover,.cap-nav a[aria-current]{color:var(--cap-fg)}
 @media (min-width:50rem){.cap-nav{display:flex}}
