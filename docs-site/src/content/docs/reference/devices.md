@@ -12,7 +12,7 @@ spec: Riding on the trainer
 | --- | --- | --- |
 | Smart trainer | Wahoo KICKR CORE | Power, speed, cadence; ERG mode at the planned watts, resistance and flat-road mode in a free ride |
 | Power meter | Favero Assioma pedals | Power, cadence and, on two-sided pedals, the left/right balance |
-| Heart rate | A Bluetooth heart-rate chest strap | Heart rate and whether the strap has skin contact |
+| Heart rate | Polar H10 chest strap | Heart rate and whether the strap has skin contact |
 
 ## Should work with
 
