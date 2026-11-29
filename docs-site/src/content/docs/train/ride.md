@@ -1,0 +1,42 @@
+---
+title: Ride on a smart trainer
+description: Capybara reads your sensors over Bluetooth and holds the trainer at the planned watts.
+spec: Riding on the trainer
+---
+
+<p class="lede">Capybara reads your power, cadence and heart rate over Bluetooth and holds the trainer at the planned watts. You only pedal.</p>
+
+## Pair your devices
+
+Pair each device once. The app remembers it for its role and connects by itself the next time.
+
+1. On the **Ride** tab, open **Devices** (also under Settings › Devices).
+2. Turn the pedals to wake the trainer. It appears under **Nearby**.
+3. Tap it and choose **Pair as Trainer**. Do the same for a **Power meter** and a **Heart-rate strap**, if you have them.
+
+| Value | Taken from | When that source goes quiet |
+| --- | --- | --- |
+| Power, cadence | Power meter | The trainer |
+| Heart rate | Heart-rate strap | Shown as missing |
+| Speed | The trainer | Shown as missing |
+
+:::note[Good to know]
+Some power pedals keep only one Bluetooth connection. Close other apps that use them, and don't let a watch hold the heart-rate strap.
+:::
+
+## Ride a planned day
+
+1. On **Today**, tap the ride.
+2. Tap **Start ride**. The trainer holds the watts of each segment in ERG mode.
+3. Ride. Each segment change sets the new watts. Stop pedalling for a moment and the trainer waits for you.
+4. Tap **Finish ride**. The ride is saved on its day with every second recorded.
+
+A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped.
+
+## Ride without a plan
+
+Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go. The ride is recorded the same way.
+
+## After the ride
+
+The ride page shows normalized power, time in target and your heart rate. **Send to Strava** shares it as a FIT file, **As image** and **Save to Photos** share its summary.

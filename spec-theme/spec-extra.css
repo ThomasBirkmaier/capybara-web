@@ -1,0 +1,14 @@
+/* Only for the specification's export (ReqSeq), on top of the docs' capybara.css: its own title,
+   headings and status badges in the site's language. */
+:root{--reqseq-font-heading:"Hanken Grotesk"}
+.site-title{color:var(--cap-fg)!important;font-weight:500!important;font-size:1rem!important;letter-spacing:-.01em;gap:10px!important}
+.site-title::after{content:"Spec";font-family:var(--__sl-font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-accent);padding-left:10px;border-left:1px solid var(--cap-line)}
+.sl-markdown-content :is(h1,h2,h3),h1#_top{font-family:var(--__sl-font)!important;font-weight:300!important;letter-spacing:-.028em}
+.sidebar-content a[aria-current="page"]{background:none!important}
+.sl-badge{border-radius:0!important;font-family:var(--__sl-font-mono);font-size:9.5px!important;letter-spacing:.1em;text-transform:uppercase;background:none!important;border:1px solid currentColor!important;padding:1px 6px!important}
+.sl-badge.success{color:var(--cap-ok)!important}
+.sl-badge.caution{color:var(--cap-warm)!important}
+.sl-badge.danger{color:#c4314b!important}
+.sl-badge.note{color:var(--cap-accent)!important}
+starlight-theme-select label{border-radius:0}
+.rq-footer,.rq-made{color:var(--cap-muted)}

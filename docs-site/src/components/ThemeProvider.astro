@@ -1,0 +1,12 @@
+---
+// One theme choice for the whole site: the product page stores it as "theme", Starlight (and the
+// specification's export) as "starlight-theme". Read either; no choice follows the system.
+---
+<script is:inline>
+  (() => {
+    let t = null;
+    try { t = localStorage.getItem('theme') || localStorage.getItem('starlight-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>

@@ -1,0 +1,22 @@
+---
+// The specification's figures, read from spec/spec-summary.json, which the app's checks write with the export.
+---
+<div class="cap-stats" id="cap-stats">
+  <div><b data-k="packages">22</b><span>Areas</span></div>
+  <div><b data-k="requirements">211</b><span>Requirements</span></div>
+  <div><b data-k="needs">62</b><span>Needs</span></div>
+  <div><b data-k="verified">–</b><span>Verified</span></div>
+</div>
+
+<script>
+  // Figures from the specification's latest run (spec/spec-summary.json, written by the app's checks).
+  fetch(new URL('../../spec/spec-summary.json', location.href)).then((r) => r.ok ? r.json() : null).then((s) => {
+    if (!s) return;
+    const set = (k, v) => { const el = document.querySelector(`#cap-stats [data-k="${k}"]`); if (el) el.textContent = v; };
+    set('packages', s.packages);
+    set('requirements', s.elements['system-requirement']);
+    set('needs', s.elements.need);
+    const share = s.verification.share;
+    set('verified', `${(share <= 1 ? share * 100 : share).toFixed(1)} %`);
+  }).catch(() => {});
+</script>

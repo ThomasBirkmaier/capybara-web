@@ -1,0 +1,9 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+const home = import.meta.env.BASE_URL.replace(/\/docs\/?$/, '') + '/';
+---
+<Default />
+<div class="cap-foot">
+  <span>Capybara · MIT</span>
+  <nav><a href={home}>Product</a><a href={home + 'legal-notice.html'}>Legal notice</a><a href={home + 'privacy.html'}>Privacy</a><a href="https://github.com/ThomasBirkmaier/capybara">GitHub ↗</a></nav>
+</div>

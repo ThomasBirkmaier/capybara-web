@@ -1,0 +1,16 @@
+---
+// The product page's single light/dark toggle instead of Starlight's three-way select.
+---
+<button type="button" class="cap-tog" aria-label="Switch between light and dark" data-cap-theme>
+  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="none" stroke="currentColor"/><path d="M7 1a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+</button>
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>('[data-cap-theme]')) {
+    b.addEventListener('click', () => {
+      const root = document.documentElement;
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); localStorage.setItem('starlight-theme', next); } catch (e) {}
+    });
+  }
+</script>

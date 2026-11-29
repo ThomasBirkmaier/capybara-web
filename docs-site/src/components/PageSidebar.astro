@@ -1,0 +1,13 @@
+---
+// Starlight's right column, plus a link to the page's area in the specification.
+import Default from '@astrojs/starlight/components/PageSidebar.astro';
+const spec = Astro.locals.starlightRoute.entry.data.spec;
+const specHref = import.meta.env.BASE_URL.replace(/\/docs\/?$/, '') + '/spec/';
+---
+<Default />
+{spec && (
+  <div class="cap-spec sl-hidden lg:sl-block">
+    <p class="cap-label">In the specification</p>
+    <a href={specHref}>{spec}</a>
+  </div>
+)}
