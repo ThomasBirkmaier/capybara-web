@@ -57,7 +57,10 @@ body{-webkit-font-smoothing:antialiased;font-size:16px}
 /* the framed column: hairlines left and right with a 16px gutter, as on the product page, and
    cross ticks where the header's rule meets them */
 :root{--cap-fl:max(16px,(100vw - var(--cap-frame))/2)}
-.page{max-width:var(--cap-frame);margin-inline:auto;border-inline:1px solid var(--cap-line);position:relative}
+.page{max-width:var(--cap-frame);margin-inline:auto;position:relative}
+/* the two hairlines are one fixed layer above header and sidebar, placed by the same --cap-fl as
+   they are, so an opaque sidebar or header can never paint over them at any width or zoom */
+body::after{content:"";position:fixed;inset:0 var(--cap-fl);border-inline:1px solid var(--cap-line);pointer-events:none;z-index:50}
 @media (max-width:calc(1280px + 32px)){.page{margin-inline:16px}}
 .page>header.header{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;overflow:visible}
 .page>header.header::before,.page>header.header::after{content:"";position:absolute;bottom:-5px;width:9px;height:9px;background:linear-gradient(var(--cap-fg),var(--cap-fg)) center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) center/1px 9px no-repeat;opacity:.55;pointer-events:none}
