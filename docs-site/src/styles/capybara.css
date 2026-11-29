@@ -63,8 +63,9 @@ body{-webkit-font-smoothing:antialiased;font-size:16px}
 body::after{content:"";position:fixed;inset:0 var(--cap-fl);border-inline:1px solid var(--cap-line);pointer-events:none;z-index:50}
 @media (max-width:calc(1280px + 32px)){.page{margin-inline:16px}}
 .page>header.header{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;overflow:visible}
-.page>header.header::before,.page>header.header::after{content:"";position:absolute;bottom:-5px;width:9px;height:9px;background:linear-gradient(var(--cap-fg),var(--cap-fg)) center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) center/1px 9px no-repeat;opacity:.55;pointer-events:none}
-.page>header.header::before{left:-5px}.page>header.header::after{right:-5px}
+/* the cross ticks sit in a fixed layer too, where the header's rule meets the hairlines */
+body::before{content:"";position:fixed;z-index:51;pointer-events:none;height:9px;top:calc(var(--sl-nav-height) - 5px);left:calc(var(--cap-fl) - 4px);right:calc(var(--cap-fl) - 4px);opacity:.55;
+  background:linear-gradient(var(--cap-fg),var(--cap-fg)) left center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) 4px 0/1px 9px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) right center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) calc(100% - 4px) 0/1px 9px no-repeat}
 mobile-starlight-toc nav{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;inset-inline:calc(var(--cap-fl) + 1px)!important}
 @media (min-width:50rem){
   :root{--sl-nav-height:67px}
@@ -80,7 +81,7 @@ header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);p
 
 /* header */
 .cap-header{display:flex;align-items:center;gap:16px;height:100%}
-.cap-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cap-fg);font-size:17px;font-weight:500;letter-spacing:-.01em;flex:none}
+.cap-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cap-fg);font-size:17px;line-height:1.55;font-weight:500;letter-spacing:-.01em;flex:none}
 .cap-brand .mark{width:30px;height:30px;color:var(--cap-accent)}
 .cap-brand small{font-family:var(--__sl-font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cap-accent);padding-left:10px;border-left:1px solid var(--cap-line)}
 .cap-search{flex:1;display:flex;justify-content:flex-end}
