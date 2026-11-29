@@ -23,6 +23,7 @@ h1{font-size:clamp(2.5rem,5vw,4.1rem)}
 h2{font-size:clamp(1.8rem,3.2vw,2.7rem)}
 p{margin:0;max-width:34em}
 .soft{color:var(--muted)}
+.label.release{margin-top:18px}.label.release a{text-decoration:none}.label.release a:hover{color:var(--fg)}
 /* rule with a tick where it meets the frame */
 .rule{border-top:1px solid var(--line);position:relative}
 .rule::before,.rule::after{content:"";position:absolute;top:-5px;width:9px;height:9px;background:linear-gradient(var(--fg),var(--fg)) center/9px 1px no-repeat,linear-gradient(var(--fg),var(--fg)) center/1px 9px no-repeat;opacity:.55}
