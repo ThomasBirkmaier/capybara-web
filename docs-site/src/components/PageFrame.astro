@@ -1,0 +1,12 @@
+---
+// Starlight's page frame with one empty, full-width bar in front of it (styled in capybara.css).
+// iOS Safari only paints the strip under its status bar in a page's colour when a real element
+// spans the top edge; the inset header doesn't, and a pseudo-element doesn't count.
+import Default from '@astrojs/starlight/components/PageFrame.astro';
+---
+<div class="cap-topbar" aria-hidden="true"></div>
+<Default>
+  <slot name="header" slot="header" />
+  <slot name="sidebar" slot="sidebar" />
+  <slot />
+</Default>

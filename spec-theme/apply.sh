@@ -8,8 +8,8 @@ out="$1"
 test -f "$out/assets/reqseq.css" || { echo "no ReqSeq export in $out" >&2; exit 1; }
 mkdir -p "$out/assets/fonts"
 cp "$here/../docs-site/src/fonts/"*.woff2 "$out/assets/fonts/"
-# viewport-fit=cover, as in the docs, so the header covers the strip under iOS Safari's status bar
-find "$out" -name '*.html' -exec sed -i.bak 's#<meta name="viewport" content="width=device-width, initial-scale=1">#<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">#' {} +
+# the docs' full-width bar behind the header (see docs-site/src/components/PageFrame.astro)
+find "$out" -name '*.html' -exec sed -i.bak 's#\(<body[^>]*>\)#\1<div class="cap-topbar" aria-hidden="true"></div>#' {} +
 find "$out" -name '*.html.bak' -delete
 {
   printf '\n/* Capybara theme (capybara-web/spec-theme) */\n'

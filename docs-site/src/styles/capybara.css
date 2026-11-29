@@ -56,34 +56,33 @@ body{-webkit-font-smoothing:antialiased;font-size:16px}
 
 /* the framed column: hairlines left and right with a 16px gutter, as on the product page, and
    cross ticks where the header's rule meets them */
-:root{--cap-fl:max(16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px),(var(--cap-vw,100vw) - var(--cap-frame))/2)}
+:root{--cap-fl:max(16px,(var(--cap-vw,100vw) - var(--cap-frame))/2)}
 .page{max-width:var(--cap-frame);margin-inline:auto;position:relative}
 /* the two hairlines are one fixed layer above header and sidebar, placed by the same --cap-fl as
    they are, so an opaque sidebar or header can never paint over them at any width or zoom */
 body::after{content:"";position:fixed;inset:0 var(--cap-fl);border-inline:1px solid var(--cap-line);pointer-events:none;z-index:50}
-@media (max-width:calc(1280px + 32px)){.page{margin-inline:var(--cap-fl)}}
+@media (max-width:calc(1280px + 32px)){.page{margin-inline:16px}}
 .page>header.header{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;overflow:visible}
 /* the cross ticks sit in a fixed layer too, where the header's rule meets the hairlines */
 body::before{content:"";position:fixed;z-index:51;pointer-events:none;height:9px;top:calc(var(--sl-nav-height) - 5px);left:calc(var(--cap-fl) - 4px);right:calc(var(--cap-fl) - 4px);opacity:.55;
   background:linear-gradient(var(--cap-fg),var(--cap-fg)) left center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) 4px 0/1px 9px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) right center/9px 1px no-repeat,linear-gradient(var(--cap-fg),var(--cap-fg)) calc(100% - 4px) 0/1px 9px no-repeat}
 mobile-starlight-toc nav{left:calc(var(--cap-fl) + 1px)!important;right:calc(var(--cap-fl) + 1px)!important;width:auto!important;inset-inline:calc(var(--cap-fl) + 1px)!important}
 @media (min-width:50rem){
-  :root{--sl-nav-height:calc(67px + var(--cap-top))}
+  :root{--sl-nav-height:67px}
   :root{--sl-content-inline-start:calc(var(--sl-sidebar-width) + var(--cap-fl))}
   #starlight__sidebar,.sidebar-pane{left:calc(var(--cap-fl) + 1px)!important}
   .sidebar-pane{border-inline-end:1px solid var(--cap-line)}
 }
-/* with viewport-fit=cover the page reaches under iOS Safari's status bar: the header grows by that
-   strip (--cap-top, part of --sl-nav-height) and pads its content below it, so the page never shows
-   through there. The header sits inside the frame, so one opaque full-width layer behind it covers the
-   gutters beside it and the status bar strip right to the edges. */
-:root{--cap-top:env(safe-area-inset-top,0px)}
-header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);padding-block:var(--cap-top) 0}
-.page::before{content:"";position:fixed;top:0;left:0;right:0;height:var(--sl-nav-height);background:var(--cap-bg);z-index:calc(var(--sl-z-index-navbar, 10) - 1)}
+header.header{border-bottom:1px solid var(--cap-line);background:var(--cap-bg);padding-block:0}
+/* the header sits inside the frame, so the page scrolled visibly through the gutters beside it and,
+   in iOS Safari, under the status bar above it. One opaque full-width bar behind the header (a real
+   element from PageFrame.astro, since Safari ignores pseudo-elements here) covers the gutters, and
+   Safari takes its colour for the status bar. It must stay hit-testable (no pointer-events:none). */
+.cap-topbar{position:fixed;top:0;left:0;right:0;height:var(--sl-nav-height);background:var(--cap-bg);z-index:calc(var(--sl-z-index-navbar, 10) - 1)}
 /* the header measures exactly like the product page's: 66px plus its rule, 24px inside the frame,
    58px and 20px below 900px, so the line and the brand don't move when switching pages */
 :root{--sl-nav-pad-x:24px}
-@media (max-width:899px){:root{--sl-nav-height:calc(59px + var(--cap-top))!important;--sl-nav-pad-x:20px}}
+@media (max-width:899px){:root{--sl-nav-height:59px!important;--sl-nav-pad-x:20px}}
 
 /* header */
 .cap-header{display:flex;align-items:center;gap:16px;height:100%}

@@ -13,14 +13,12 @@ export default defineConfig({
       description: 'How to plan, lift, ride and review with Capybara, and how it works out its numbers.',
       favicon: '/favicon.svg',
       customCss: ['./src/styles/capybara.css'],
-      // viewport-fit=cover lets the page paint the strip under iOS Safari's status bar itself, so
-      // the header can cover it (capybara.css) instead of the page text scrolling through it
-      head: [{ tag: 'meta', attrs: { name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' } }],
       components: {
         Header: './src/components/Header.astro',
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
         PageSidebar: './src/components/PageSidebar.astro',
+        PageFrame: './src/components/PageFrame.astro',
         Footer: './src/components/Footer.astro',
       },
       lastUpdated: true,
