@@ -120,6 +120,12 @@
   node('sensors', 'in', uv(-10.4, 2.4), 'Bluetooth sensors', 'trainer · pedals · HR strap',
     [...puck(-1.05, 0.1, 0.56, 0.36), ...puck(0.15, -0.75, 0.4, 0.24), ...puck(0.5, 0.75, 0.4, 0.24)],
     [{ pts: ring([-1.05, 0.37, 0.1], [1, 0, 0], [0, 0, 1], 0.2, 16), fill: 'accent', stroke: false }]);
+  // A bike computer lying on its back: body, screen with a ride trace, two buttons.
+  node('edge', 'in', uv(-8.6, 7.6), 'Garmin Edge', 'rides over Bluetooth',
+    [...rbox(-0.68, 0, -0.98, 0.68, 0.34, 0.98, 0.3, 'ink'), ...rbox(-0.5, 0.34, 1.04, -0.18, 0.4, 1.16, 0.05), ...rbox(0.18, 0.34, 1.04, 0.5, 0.4, 1.16, 0.05)],
+    [pill(-0.52, -0.78, 0.52, 0.66, 0.35, 0.12, 'screen'),
+      line([[-0.4, 0.36, 0.45], [-0.15, 0.36, 0.05], [0.08, 0.36, 0.25], [0.38, 0.36, -0.5]], { accent: true }),
+      line([[-0.4, 0.36, -0.6], [0.1, 0.36, -0.6]], { dim: 0.5 })]);
   node('files', 'in', uv(-10, -3.2), 'Activity files', 'FIT · GPX · TCX · Strava archive',
     [...slab(1.5, 1.9, 0.14, 0, 0, 0, 0.22), ...slab(1.5, 1.9, 0.14, 0.2, 0.14, 0.1, 0.22), ...slab(1.5, 1.9, 0.14, 0.4, 0.28, 0.2, 0.22)],
     [line([[-0.25, 0.55, -0.4], [0.8, 0.55, -0.4]], { accent: true }), line([[-0.25, 0.55, 0.0], [0.8, 0.55, 0.0]], { dim: 0.5 }), line([[-0.25, 0.55, 0.4], [0.4, 0.55, 0.4]], { dim: 0.5 })]);
@@ -147,6 +153,7 @@
     app: ['On the phone', 'Capybara', 'Plan a block, train it set by set, ride it and review it. Everything is kept in a store on the phone, with no account and no server.'],
     athlete: ['You', 'Athlete', 'Log each set as you lift it. Loads come from your 1RM and target RPE, and the rest timer runs on the lock screen.'],
     sensors: ['Comes in', 'Bluetooth sensors', 'Pair a smart trainer, power pedals and a heart-rate strap. In ERG mode the trainer holds the planned watts while the app records power, cadence and heart rate.'],
+    edge: ['Comes in', 'Garmin Edge', 'Pair your Edge and load the rides Capybara doesn\u2019t have yet, over Bluetooth, also the ones Garmin Connect already synced. Nothing on the Edge changes.'],
     files: ['Comes in', 'Activity files', 'Bring in earlier rides as FIT, GPX or TCX, or a whole Strava archive. They count toward your training load and power profile.'],
     maps: ['Runs by itself', 'Apple Maps', 'An imported ride shows its route on a map. The app loads Apple\u2019s map tiles for that area. The route itself stays on the phone.'],
     calendar: ['On request', 'Calendar', 'Add a day or a whole week to your calendar. The events are kept in step when a session moves.'],
@@ -167,6 +174,7 @@
   }
   route('athlete', 'zx', 'both', 'in');
   route('sensors', 'zx', 'in', 'in');
+  route('edge', 'zx', 'in', 'in');
   route('files', 'xz', 'in', 'in');
   route('maps', 'xz', 'in', 'auto');
   route('calendar', 'zx', 'out', 'request');

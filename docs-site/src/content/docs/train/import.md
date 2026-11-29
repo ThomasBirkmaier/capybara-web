@@ -1,10 +1,23 @@
 ---
 title: Import rides and history
-description: FIT, GPX and TCX files, a Strava archive, and old training records.
+description: Rides from a Garmin Edge, FIT, GPX and TCX files, a Strava archive, and old training records.
 spec: Imported activities
 ---
 
 <p class="lede">Bring in what you trained before or elsewhere, so the app knows your history.</p>
+
+## From a Garmin Edge
+
+Pair the Edge once, then load its rides whenever you come home.
+
+1. Open Settings › Devices › **Bike computer** and tap **Search for a Garmin Edge**. Tap your Edge in the list. It is found also while Garmin Connect is connected to it, so you don't need to unpair it there.
+2. After a ride, open Settings › **Import activities** and tap **Load from** and your Edge's name.
+3. Keep the Edge switched on and close to the phone. The app looks at every file on the Edge, about a minute, then loads the rides you don't have yet. You can leave the app meanwhile.
+4. Check the preview and import.
+
+The app finds every ride on the Edge, also the ones Garmin Connect has already synced. It skips a ride that starts within two minutes before or during one you already have, so copies imported from Strava and parts of a ride the Edge saved in several files don't come in twice. It loads about 2 KB a second, so a long ride takes a few minutes.
+
+Nothing on the Edge changes: the app deletes nothing and marks nothing as synced, so Garmin Connect still gets every ride.
 
 ## Activity files
 
