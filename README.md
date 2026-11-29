@@ -13,7 +13,7 @@ The product page is plain HTML, CSS and JavaScript with no build step and no dep
 | `assets/fonts/` | Hanken Grotesk and Martian Mono, under the SIL Open Font License |
 | `legal-notice.html`, `privacy.html` | legal pages |
 | `docs-site/` | the docs (`npm ci && npm run dev` there to work on them) |
-| `spec/` | the app's specification as exported by ReqSeq, pushed by the app's checks |
+| `spec/` | the app's specification as exported by [ReqSeq](https://thomasbirkmaier.github.io/ReqSeq-web/) ([repository](https://github.com/ThomasBirkmaier/ReqSeq)), pushed by the app's checks |
 | `spec-theme/` | dresses that export in the docs' theme when the site is published |
 
 Nothing is loaded from other servers, on the product page or in the docs.
