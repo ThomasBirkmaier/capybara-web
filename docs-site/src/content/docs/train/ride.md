@@ -8,7 +8,7 @@ spec: Riding on the trainer
 
 ## Pair your devices
 
-Pair each device once. The app remembers it for its role and connects by itself the next time.
+Pair each device once. The app remembers it for its role and connects by itself the next time. Which trainers, power meters and straps work is in [Compatible devices](/capybara-web/docs/reference/devices/).
 
 1. On the **Ride** tab, open **Devices** (also under Settings › Devices).
 2. Turn the pedals to wake the trainer. It appears under **Nearby**.

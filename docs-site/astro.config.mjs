@@ -27,7 +27,7 @@ export default defineConfig({
         { label: 'Train', items: ['train/plan-a-block', 'train/strength-day', 'train/ride', 'train/progress', 'train/import', 'train/calendar-pdf-sharing', 'train/backup', 'train/second-athlete'] },
         { label: 'Plan with Claude', collapsed: true, items: ['claude', 'claude/folder', 'claude/desktop', 'claude/app', 'claude/plan-kinds', 'claude/coach-notes'] },
         { label: 'How the numbers work', collapsed: true, items: ['numbers/loads', 'numbers/one-rep-max', 'numbers/load-curve', 'numbers/training-load', 'numbers/power-profile', 'numbers/focus'] },
-        { label: 'Reference', collapsed: true, items: ['reference/glossary', 'reference/file-formats', 'reference/claude-desktop-tools', 'reference/calculation-rules'] },
+        { label: 'Reference', collapsed: true, items: ['reference/devices', 'reference/glossary', 'reference/file-formats', 'reference/claude-desktop-tools', 'reference/calculation-rules'] },
         { label: 'Specification', items: [{ label: 'Overview', slug: 'spec' }, { label: 'All requirements', link: "https://thomasbirkmaier.github.io/capybara-web/spec/", attrs: { target: '_self', class: 'ext' } }, { label: 'Made with ReqSeq', link: 'https://thomasbirkmaier.github.io/ReqSeq-web/', attrs: { class: 'ext' } }] },
         { label: 'Architecture', collapsed: true, items: ['architecture', 'architecture/domain', 'architecture/data', 'architecture/sessions', 'architecture/exchange', 'architecture/checks'] },
         { label: 'Build it yourself', collapsed: true, items: ['build', 'build/fork'] },
