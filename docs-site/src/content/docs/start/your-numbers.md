@@ -39,7 +39,7 @@ Only if you ride.
 Take the values from a power test, for example from your training app. Rides before the test date keep the values of their time.
 
 :::tip[No test yet?]
-Import your past rides under Settings › **Import activities**. The power profile then shows **From your rides**: your best 20 minutes of the last 90 days give a lower bound for your FTP. With heart rate on enough steady rides, the app places it more closely and offers **Use … W as FTP**. See [FTP, MAP and LTHR](/capybara-web/docs/numbers/power-profile/).
+Estimate all four. A rough guess is better than an empty field, and the app needs every value to work out your targets. Your best power over about 5 s, 1 min and 5 min from any hard ride gives the first three, and about 95 % of a hard 20-minute effort gives your FTP. Then import your past rides under Settings › **Import activities**. The power profile then shows **From your rides**: your best 20 minutes of the last 90 days give a lower bound for your FTP. With heart rate on enough steady rides, the app places it more closely and offers **Use … W as FTP**. See [FTP, MAP and LTHR](/capybara-web/docs/numbers/power-profile/).
 :::
 
 ## Then
