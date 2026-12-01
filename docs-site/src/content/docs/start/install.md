@@ -11,5 +11,5 @@ Capybara is a published snapshot of an app built for one athlete's own training.
 4. Pick the **Capybara-iOS** scheme and your iPhone, then press <kbd>⌘R</kbd>.
 
 :::note[Good to know]
-With a free Apple developer account the app runs for seven days before you need to install it again.
+With a free Apple developer account the app runs for seven days before you need to install it again. Two days and one day before it runs out, the app reminds you with a notification at 7 pm.
 :::
