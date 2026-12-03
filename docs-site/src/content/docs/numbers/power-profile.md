@@ -17,7 +17,7 @@ Targets are rounded to 5 W. You can scale a ride by up to ±10 %.
 
 ## Heart-rate zones
 
-With an LTHR, the five heart-rate zones follow Joe Friel's cycling zones: Z1 below 81 %, Z2 from 81 %, Z3 from 90 %, Z4 from 94 % and Z5 from 100 % of the LTHR. Without an LTHR they come from the maximum heart rate (Z2 from 60 %, Z3 70 %, Z4 80 %, Z5 90 %). The power profile lists each zone with its bpm, and the ride screen gives your heart rate as a share of that same value, such as "82 % LTHR".
+With an LTHR, the five heart-rate zones follow Coggan's levels: Z1 below 69 %, Z2 from 69 %, Z3 from 84 %, Z4 from 95 % and Z5 from 106 % of the LTHR. The line between Z2 and Z3 is an average, so it sits on the safe side; plan endurance rides by power and let heart rate be the brake. Without an LTHR they come from the maximum heart rate (Z2 from 60 %, Z3 70 %, Z4 80 %, Z5 90 %). The power profile lists each zone with its bpm, and the ride screen gives your heart rate as a share of that same value, such as "82 % LTHR".
 
 ## FTP from heart rate
 
