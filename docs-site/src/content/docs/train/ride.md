@@ -33,6 +33,12 @@ Some power pedals keep only one Bluetooth connection. Close other apps that use 
 
 A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped.
 
+## Heart-rate brake on long easy rides
+
+In an ERG segment of at least 20 minutes below 75 % of your FTP, the app keeps you in zone 2 as your heart rate drifts up over a long ride. Once your heart rate (as a 60-second mean) has stayed at or above the zone 2 limit for 2 minutes, the target drops by 5 W, and again 2 minutes later if it is still high. When your heart rate has stayed at least 5 bpm below the limit for 3 minutes, the watts come back in 5 W steps. The first 5 minutes of a segment are left alone, the target never goes above the plan, and never more than 15 % below it; there the app tells you once that your heart rate stays high.
+
+The limit is the segment's planned heart-rate target, else the start of heart-rate zone 3. A bar above the buttons shows the cut; **Off** brings back the plan for the rest of the ride. The ride page shows the lowest and the last cut of each interval.
+
 ## Ride without a plan
 
 Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go. The ride is recorded the same way.
