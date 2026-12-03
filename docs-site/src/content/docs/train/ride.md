@@ -39,4 +39,4 @@ Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go.
 
 ## After the ride
 
-The ride page shows normalized power, time in target and your heart rate. **Send to Strava** shares it as a FIT file, **As image** and **Save to Photos** share its summary.
+The ride page shows normalized power, time in target and your heart rate. Time in target counts as the ride screen judged it: a target planned as one value counts with ±5 %, each second with your power over the last 5 seconds, and the first seconds of each interval, while you get up to the new target, are left out. **Send to Strava** shares it as a FIT file, **As image** and **Save to Photos** share its summary.
