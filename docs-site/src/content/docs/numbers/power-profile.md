@@ -15,6 +15,10 @@ spec: Power profile and thresholds
 
 Targets are rounded to 5 W. You can scale a ride by up to ±10 %.
 
+## Heart-rate zones
+
+With an LTHR, the five heart-rate zones follow Joe Friel's cycling zones: Z1 below 81 %, Z2 from 81 %, Z3 from 90 %, Z4 from 94 % and Z5 from 100 % of the LTHR. Without an LTHR they come from the maximum heart rate (Z2 from 60 %, Z3 70 %, Z4 80 %, Z5 90 %). The power profile lists each zone with its bpm, and the ride screen gives your heart rate as a share of that same value, such as "82 % LTHR".
+
 ## FTP from heart rate
 
 From even stretches of recent rides the app draws a line through power against heart rate. Your FTP estimate is the power where that line meets your threshold heart rate, with a band for the scatter. Too few rides, or too little spread of power, give no estimate.
