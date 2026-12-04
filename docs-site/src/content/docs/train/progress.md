@@ -6,6 +6,8 @@ spec: Progress and statistics
 
 <p class="lede">The Progress tab shows where you stand. A block's statistics show how it went.</p>
 
+Every chart over days, sessions or a ride can be read exactly: touch and hold it, then move your finger. A thin line marks the nearest point and a small box shows its date and values. Lift the finger and it is gone; a quick swipe still scrolls the page.
+
 ## Progress tab
 
 - **Lifts**: each main lift's running 1RM estimate, with a calm trend line and a band for the day-to-day spread. A lift counts as rising or falling only when it moved by at least 2 % in six weeks and more than its own spread.
