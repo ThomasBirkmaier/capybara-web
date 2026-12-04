@@ -163,6 +163,10 @@ One round of an exercise. A planned set has a target (reps or a hold time) and a
 
 An indoor bike trainer such as a Wahoo KICKR that reports power, cadence and speed over Bluetooth and can be set to a power. Also called: Trainer, KICKR.
 
+### Systemic load
+
+How much one hard set of an exercise tires the whole body, beyond the muscles it trains: from 0.05 for a lateral raise to 1.0 for a squat. Every exercise in the catalog is rated by moved muscle mass, absolute load, axial loading and stabilisation; the exercise page shows it as a level. It changes only when you confirm a suggestion from Claude.
+
 ### Tonnage
 
 Weight times reps, summed over sets. Sets of bodyweight exercises carry no tonnage.

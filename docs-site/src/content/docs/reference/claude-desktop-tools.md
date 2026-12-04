@@ -17,15 +17,15 @@ spec: MCP server for Claude Desktop
 | `week_details` | One week with its days, exercises and rides |
 | `ride_templates` | The interval library, with the template a variant is based on |
 | `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend |
-| `list_exercises` | The exercise library with factors and 1RMs |
+| `list_exercises` | The exercise library with muscle shares, systemic load, factors and 1RMs; search by name or muscle group |
 | `exercise_history` | One exercise's sets and estimates over a period |
-| `weekly_series` | The weekly figures behind the statistics |
+| `weekly_series` | The weekly figures behind the statistics, with hard sets per muscle and the systemic load per week |
 | `training_load` | Load, fitness, fatigue and form for strength and bike |
 | `list_activities` | Imported activities, such as a Strava archive |
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
 | `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
-| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft |
+| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week |
 | `patch_plan` | Changes a draft in single places and checks it again |
 | `save_plan` | Saves a checked draft into `Plans/` |
 
