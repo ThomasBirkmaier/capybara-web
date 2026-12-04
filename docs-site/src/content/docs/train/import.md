@@ -29,7 +29,7 @@ An activity that starts within two minutes of one you already have, with a simil
 
 An imported ride gets its own page with its curves, its bests against earlier rides, other rides on the same route, and a map.
 
-When other rides share its route, **History of this route** shows how they developed and lets you tick two of them to compare their power, heart rate and cadence over the ride.
+When other rides share its route, **History of this route** shows how they developed and lets you tick two of them to compare their power, heart rate and cadence kilometre by kilometre. Rides count as the same route only when they took the same roads; a short detour of up to 1 km is fine.
 
 :::caution[One automatic request]
 The map loads Apple's map tiles for the area it shows. The route itself stays on the phone.
