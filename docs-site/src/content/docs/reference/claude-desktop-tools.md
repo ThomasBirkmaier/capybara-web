@@ -15,7 +15,8 @@ spec: MCP server for Claude Desktop
 | `profile` | 1RMs and their estimates, power profile, load curves, blocks, recent rides |
 | `focus` | The focus in force and where you stand against it |
 | `week_details` | One week with its days, exercises and rides |
-| `ride_templates` | The interval library |
+| `ride_templates` | The interval library, with the template a variant is based on |
+| `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend |
 | `list_exercises` | The exercise library with muscle shares, systemic load, factors and 1RMs; search by name or muscle group |
 | `exercise_history` | One exercise's sets and estimates over a period |
 | `weekly_series` | The weekly figures behind the statistics, with hard sets per muscle and the systemic load per week |
