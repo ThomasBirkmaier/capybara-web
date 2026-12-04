@@ -16,7 +16,7 @@ spec: MCP server for Claude Desktop
 | `focus` | The focus in force and where you stand against it |
 | `week_details` | One week with its days, exercises and rides |
 | `ride_templates` | The interval library |
-| `list_exercises` | The exercise library with factors and 1RMs |
+| `list_exercises` | The exercise library with muscle shares, factors and 1RMs; search by name or muscle group |
 | `exercise_history` | One exercise's sets and estimates over a period |
 | `weekly_series` | The weekly figures behind the statistics |
 | `training_load` | Load, fitness, fatigue and form for strength and bike |
