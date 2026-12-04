@@ -15,6 +15,6 @@ spec: Claude exchange - block plans
 | Log | Fills in the sets of a hand-filled weekly sheet Claude read from a photo | Days that already have sets |
 | Focus | Sets your focus per main lift and the bike, shown in Progress | Plans |
 
-Block and week plans may also adjust the 1RM factors of variations. The preview lists every change before you confirm.
+Block and week plans and revisions may also adjust the 1RM factors of variations and, for any lifting exercise, its systemic load and muscle shares. These values never change on their own: Claude suggests them with a reason, and the preview lists every change, old and new, before you confirm.
 
 The exact format is in [File formats](/capybara-web/docs/reference/file-formats/).

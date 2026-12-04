@@ -20,7 +20,7 @@ Open a block on the **Plan** tab and its statistics:
 | View | Shows |
 | --- | --- |
 | Plan vs. actual | The share of planned sets done, whether reps and RPE matched the plan, and extra work |
-| Distribution | Tonnage, strain and hard sets per muscle group |
+| Distribution | Tonnage, strain and hard sets per muscle group. A hard set counts fully for the muscles the exercise trains directly and half for its other muscles with a share of at least 15 %, the same way Claude counts it |
 | 1RM | Each main lift's estimate over the block |
 
 A finished block also gets a review: how each main lift's estimated 1RM changed, top sets that beat earlier blocks, the effect of the deload, and the block's rides.
