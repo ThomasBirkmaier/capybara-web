@@ -15,6 +15,7 @@ div.rq-render-error { margin-top: 0.5rem; }
 .sl-markdown-content ol.rq-criteria-list { list-style: none; padding-inline-start: 0; }
 .sl-markdown-content ol.rq-criteria-list > li { border-inline-start: 2px solid var(--sl-color-gray-5); padding-inline-start: 1rem; margin-top: 1rem; }
 .rq-criterion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.rq-criterion-validity { font-size: var(--sl-text-sm); }
 .rq-criterion-status { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
 .rq-criterion-status .rq-legend { margin-inline-start: 0.25rem; }
 .rq-legend { color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); }
