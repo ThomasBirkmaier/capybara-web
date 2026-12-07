@@ -135,6 +135,8 @@ footer nav{display:flex;gap:20px}
 .doc h1{font-size:clamp(2rem,4vw,3rem)}
 .doc h2{font-size:1.25rem;font-weight:500;letter-spacing:-.01em;margin-top:22px}
 .doc a{color:var(--accent)}
+.doc h3{font-size:1rem;font-weight:500;margin-top:8px}
+.doc ul{margin:0;padding-left:1.2rem;display:grid;gap:8px}
 
 /* adapts to you */
 .learn{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
