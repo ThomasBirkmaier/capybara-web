@@ -8,9 +8,9 @@ spec: Calendar
 
 ## Calendar
 
-**Add to Calendar** on a day, or **Add week to calendar**, puts training days into a calendar you pick, at a time with travel time around it, or as all-day entries.
+**Add to Calendar** on a day, or **Add week to calendar**, puts training days into a calendar you pick, at a time you choose, or as all-day entries.
 
-The app keeps the entries in step: a moved day moves its entry, a skipped day is marked, and a finished day gets its real time and a list of what you did.
+The app keeps the entries in step: a moved day moves its entry, a skipped day is marked, and a finished day gets its real time, from the moment you tapped Start to your last logged set (a ride: its recording), and a list of what you did.
 
 ## PDF
 
