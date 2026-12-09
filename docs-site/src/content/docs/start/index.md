@@ -3,7 +3,7 @@ title: What Capybara is
 description: An iPhone app to plan, train and review strength training and indoor cycling.
 ---
 
-Capybara is an iPhone app to plan, train and review strength training and indoor cycling. It has no account, no server and no AI inside the app.
+Capybara is an iPhone app to plan, train and review strength training and indoor cycling. It has no account, no server and no AI inside the app. It's free on the App Store: see [Get it on your iPhone](/capybara-web/docs/start/install/).
 
 - **Plan** blocks of strength and ride days, with progression and deloads.
 - **Train** set by set, with loads from your 1RM and target RPE, PR detection and a rest timer on the lock screen.

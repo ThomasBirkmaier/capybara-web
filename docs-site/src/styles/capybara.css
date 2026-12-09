@@ -232,3 +232,10 @@ h1#_top{font-weight:300;letter-spacing:-.028em;text-wrap:balance}
 .cap-showcase .cap-showcase-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
 .cap-showcase-links a{color:var(--cap-fg);text-decoration:none;border-bottom:1px solid var(--cap-accent);padding-bottom:1px}
 .cap-showcase-links a:hover{color:var(--cap-accent)}
+
+/* Apple's App Store badge, unchanged: black on light, white on dark */
+.cap-store{display:inline-flex;line-height:0;margin-block:.5rem}
+.cap-store img{height:46px;width:auto}
+.cap-store img.dk{display:none}
+:root[data-theme="dark"] .cap-store img.lt{display:none}
+:root[data-theme="dark"] .cap-store img.dk{display:block}
