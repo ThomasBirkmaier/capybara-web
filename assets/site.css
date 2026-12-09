@@ -71,6 +71,11 @@ h1 em{font-style:normal;color:var(--accent)}
 .btn:hover{background:var(--fg);color:var(--bg)}
 .btn.ghost{border-color:var(--line);color:var(--muted)}
 .btn.ghost:hover{background:none;color:var(--fg);border-color:var(--fg)}
+.store{display:inline-flex;align-items:center;line-height:0}
+.store img{height:48px;width:auto}
+.store img.dk{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .store img.dk{display:block}:root:not([data-theme="light"]) .store img.lt{display:none}}
+:root[data-theme="dark"] .store img.dk{display:block}:root[data-theme="dark"] .store img.lt{display:none}
 .facts{display:flex;gap:8px 20px;flex-wrap:wrap;list-style:none;padding:0;margin:0}
 .list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);font-size:15px}
 .list li{display:grid;grid-template-columns:8.2rem 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}

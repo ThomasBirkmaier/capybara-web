@@ -10,6 +10,7 @@ The product page is plain HTML, CSS and JavaScript with no build step and no dep
 | `assets/site.css` | all styles, light and dark |
 | `assets/scene.js` | the isometric scene, drawn on a 2D canvas |
 | `assets/screens/` | app screenshots, taken with the app's demo data |
+| `assets/app-store-badge-{black,white}.svg` | Apple's "Download on the App Store" badge, unchanged from Apple's marketing tools (Apple's artwork; a copy for the docs sits in `docs-site/public/`) |
 | `assets/fonts/` | Hanken Grotesk and Martian Mono, under the SIL Open Font License |
 | `legal-notice.html`, `privacy.html` | legal pages |
 | `docs-site/` | the docs (`npm ci && npm run dev` there to work on them) |
