@@ -13,6 +13,7 @@ spec: Riding on the trainer
 | Smart trainer | Wahoo KICKR (v6) | Power, speed, cadence; ERG mode at the planned watts, resistance and flat-road mode in a free ride |
 | Power meter | Favero Assioma pedals | Power, cadence and, on two-sided pedals, the left/right balance |
 | Heart rate | Polar H10 chest strap | Heart rate and whether the strap has skin contact |
+| Electronic shifting | Shimano 105 Di2 (12-speed) | Battery level only |
 
 ## Should work with
 
@@ -23,8 +24,20 @@ Capybara needs nothing beyond these Bluetooth services. A device that offers the
 | Smart trainer | Fitness Machine Service (FTMS), with Indoor Bike Data and the Fitness Machine Control Point | Reading power, speed and cadence; ERG mode needs the control point's *Set Target Power* |
 | Power meter | Cycling Power Service | Power; cadence needs crank revolution data, balance the pedal power balance field |
 | Heart rate | Heart Rate Service | Heart rate |
+| Any of the above, electronic shifting | Battery Service | The battery level |
 
 That covers most current smart trainers, power pedals and cranks, and heart-rate straps, and watches that broadcast heart rate over Bluetooth.
+
+## Battery levels
+
+Every paired device that offers the Bluetooth Battery Service shows how full it is. On the ride screens a ring around the device's symbol fills with the level. It turns orange below 25 %, when the percentage also appears beside it, and red below 10 %. The two Assioma pedals share one ring, the left pedal on its left half and the right on its right. Tap a device for its name, each level and when it was read. Settings › Devices lists the last levels too. The trainer runs on mains power and only shows that it is connected.
+
+When a battery drops below 10 %, the app posts one quiet notification. It stays on the Lock Screen, so you still see it after the ride. It comes again only after that battery was charged above 25 %.
+
+- **Two-sided Assioma pedals** keep a Bluetooth connection per pedal. Only the left one measures power; the right one is paired along with it for its battery, on its own when the search finds exactly one.
+- **Shimano Di2** pairs as *electronic shifting* in Settings › Devices. It is read for its battery only, a short connection every ten minutes during a ride, so a bike computer can stay connected to it. A Di2 sleeps when the bike doesn't move. On the trainer it may miss a read now and then, and the ring shows the last level dimmed.
+
+The levels stay on the phone.
 
 ## Not supported
 
