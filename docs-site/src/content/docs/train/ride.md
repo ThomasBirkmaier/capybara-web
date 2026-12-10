@@ -39,6 +39,14 @@ In an ERG segment of at least 20 minutes below 75 % of your FTP, the app keeps y
 
 The limit is the segment's planned heart-rate target, else the start of heart-rate zone 3. A bar above the buttons shows the cut; **Off** brings back the plan for the rest of the ride. The ride page shows the lowest and the last cut of each interval.
 
+## Heart-rate hold in zone 2
+
+A plan can ask the trainer to follow your heart rate instead of fixed watts: Claude marks an easy ERG segment of at least 20 minutes to *hold* a heart-rate range in % of your LTHR, such as 76–81 %. The ride day shows it with a **♥ Heart-rate hold** chip, a hatched part of the profile and the range in the table; on the ride, the segment's name carries **♥ HR hold** and a bar above the buttons says what the hold does.
+
+The segment starts at the middle of its planned watts. From minute 8 the app predicts where your heart rate is heading, from the last minute's heart rate and the watts you just changed, and moves the target in 5 W steps: down once the prediction has stayed above the range for a minute, up once it has stayed below for 90 seconds. It never goes above 75 % of your FTP, nor more than 25 % below the start; at that floor it tells you once. A range narrower than 8 bpm is widened, since a tighter one makes the watts swing. Pedalling pauses and a gap in the ride make it wait a minute, and it only steps while the trainer holds ERG. **Off** keeps the current watts for the rest of the ride. The ride page lists each hold segment's start and last target.
+
+The hold needs an FTP and an LTHR in your power profile; without them the segment rides at its planned watts. In a hold segment the heart-rate brake stays out.
+
 ## Ride without a plan
 
 Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go. The ride is recorded the same way.
