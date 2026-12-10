@@ -33,6 +33,16 @@ Some power pedals keep only one Bluetooth connection. Close other apps that use 
 
 A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped.
 
+## Read the cards while you ride
+
+Each of the three cards answers one question with a small graph beside the number.
+
+- **Power: where am I, and what comes next?** The graph spans the whole ride from the start. Each column is 30 seconds in the colour of its zone, faint when it missed the target of its segment. The planned segments stand behind the columns, so you see the next interval coming, and the top corner counts down to it ("02:28 → 250 W").
+- **Heart rate: how does my body respond?** The same columns across the whole ride, on a fixed scale of your heart-rate zones. Drift and recovery between intervals show at a glance.
+- **Cadence: how even is my pedalling?** One column per rpm, showing how often you rode it in this segment, with the share on target above it.
+
+A finished column never changes. Nothing scrolls, and only the newest column grows. A free ride's graph starts at 30 minutes wide and widens as you ride. Its cadence covers the last 10 minutes.
+
 ## Heart-rate brake on long easy rides
 
 In an ERG segment of at least 20 minutes below 75 % of your FTP, the app keeps you in zone 2 as your heart rate drifts up over a long ride. Once your heart rate (as a 60-second mean) has stayed at or above the zone 2 limit for 2 minutes, the target drops by 5 W, and again 2 minutes later if it is still high. When your heart rate has stayed at least 5 bpm below the limit for 3 minutes, the watts come back in 5 W steps. The first 5 minutes of a segment are left alone, the target never goes above the plan, and never more than 15 % below it; there the app tells you once that your heart rate stays high.
