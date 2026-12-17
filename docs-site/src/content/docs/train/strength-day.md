@@ -11,7 +11,7 @@ spec: Strength session
 1. On **Today**, tap the day and **Start training**. The stopwatch starts, or with your first logged set.
 2. For a main lift or a variation, the app suggests a weight range from your 1RM, the planned reps and the target RPE.
 3. Change weight, reps or RPE with the wheels if they differ, then log the set. Under each set you see what you did in the same set last week.
-4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Add or take 15 seconds, or skip it.
+4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Add or take 15 seconds, or skip it, also from the Lock Screen. A light tap tells you when 10 seconds are left, and another when the rest is over.
 5. After the last set, the app offers to **Finish**.
 
 A summary follows: the first main lift's top set and its estimated 1RM, whether the plan was met, the time and your hard sets.
