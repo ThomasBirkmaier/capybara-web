@@ -14,10 +14,11 @@ Every chart over days, sessions or a ride can be read exactly: touch and hold it
 - **Focus**: for each main lift the estimate now, the best of the last six weeks and the best ever; for the bike the FTP estimate, the 20-minute bests and the weekly target.
 - **Load**: [training load](/capybara-web/docs/numbers/training-load/) across lifting and riding, with fitness, fatigue and form.
 - **Training time** per week, month and year, split by strength and rides and by easy, middle and hard.
+- **Running block**: the block's weeks, from the first to the deload, with one dot per strength session and ride (filled when done, a ring when open, grey when skipped) and the current week framed. Below it, how much harder or easier than planned your sets felt each week: the mean of logged minus planned RPE, one line for the main lifts with their variations and one for accessories. Then the sessions done and the sets with full reps. **Block statistics** opens the rest.
 
 ## A block's statistics
 
-Open a block on the **Plan** tab and its statistics:
+Open a block on the **Plan** tab, or the running block from the Progress tab, and its statistics:
 
 | View | Shows |
 | --- | --- |
