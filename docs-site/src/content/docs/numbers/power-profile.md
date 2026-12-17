@@ -25,6 +25,12 @@ From even stretches of recent rides the app draws a line through power against h
 
 The app proposes a new FTP only when the estimate clearly clears the entered one, now and two weeks ago.
 
+## FTP from an RPO 1-12 test
+
+The RPO 1-12 test is a 55-minute ride: one minute all-out, 20 minutes easy, then twelve minutes all-out, both efforts ridden freely without ERG. The app recognises it by a free 60-second segment named "RPO 1" followed by a free 720-second segment named "RPO 12". Your FTP is the 12-minute power minus 5 % of the 1-minute power: 420 W and 215 W give 194 W.
+
+After the ride, the ride's page shows both efforts, the FTP against the one you started with, and the 12 minutes minute by minute. The test doesn't count if an effort was cut short, paused, ridden in ERG or stopped for more than 10 seconds, if the minute wasn't clearly harder than the 12 minutes, or if the recovery was too hard. Uneven pacing or a large change gets a hint. Your FTP changes only when you tap Apply, also when it is lower. The 5 % come from a study of 23 trained cyclists; the test suits tracking your form, not replacing a lab test.
+
 ## LTHR from hard rides
 
 Without an entered LTHR, the app learns it from your hardest fitting ride, raises it at once on a higher one, and keeps it through easy weeks.
