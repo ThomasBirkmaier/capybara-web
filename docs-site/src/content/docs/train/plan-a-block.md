@@ -10,7 +10,7 @@ A block holds weeks, each week holds training days, and each strength day holds 
 
 ## Plan the first week
 
-1. On the **Plan** tab, tap **New block**.
+1. On the **Plan** tab, tap **+** next to **Blocks** (New block).
 2. Name it, pick the start date and the weekdays you train. The app puts one empty day on each of them.
 3. Add exercises to each day and set their sets with the wheels: number of sets, reps, target RPE, weight or hold time.
 
