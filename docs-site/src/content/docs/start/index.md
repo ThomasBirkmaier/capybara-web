@@ -11,5 +11,6 @@ Capybara is an iPhone app to plan, train and review strength training and indoor
 - **Review** 1RM trends, blocks, training load across lifting and riding, and your power profile.
 - **Learn the athlete**: your 1RM from everyday sets, a personal load curve, exercise factors, FTP and LTHR from rides. It starts from general rules and adapts as data grows.
 - **Plan with Claude**, outside the app: export into a folder, get a plan file back, checked and previewed before it is imported.
+- **Make it yours** with five calm color schemes, each with its own app icon. See [Colors, haptics and the Lock Screen](/capybara-web/docs/train/look-and-feel/).
 
 The app has four tabs: **Today**, **Plan**, **Ride** and **Progress**. Settings sit behind the gear on Today.

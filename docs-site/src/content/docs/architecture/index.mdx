@@ -17,7 +17,7 @@ import BuildingBlocks from '../../../components/architecture/BuildingBlocks.astr
 | --- | --- |
 | App shell<br/>`CapybaraIOS/` | SwiftUI screens grouped by tab and feature, plus the few pieces that need the system: Bluetooth, the calendar, files and the share sheet. It holds no training logic. |
 | Domain package<br/>`Packages/CapybaraTraining/` | Data models, the calculation engines for strength and the bike, the session logic, the file formats and their checks. Most of the code and nearly all tests live here. |
-| Live Activity<br/>`CapybaraLiveActivity/` | The rest timer on the Lock Screen and in the Dynamic Island. Its buttons run in the app. |
+| Live Activities<br/>`CapybaraLiveActivity/` | The rest timer and the running ride on the Lock Screen and in the Dynamic Island. The rest timer's buttons run in the app. The extension links only the small `CapybaraDesignTokens` library for the color schemes. A "This week" home-screen widget is built here but not yet in the app. |
 | Claude Desktop extension<br/>`Packages/CapybaraMCP/` | An optional MCP server for the Mac. It reads the exchange folder and saves plans after checking them with the domain package's own validators. |
 | File formats<br/>`docs/interchange/` | The export, plan, notes and backup formats and the calculation rules, written down. |
 | Second calculator<br/>`tools/recalc/` | A Python tool that knows only the written calculation rules and recalculates an export, to catch the app and its documents drifting apart. |

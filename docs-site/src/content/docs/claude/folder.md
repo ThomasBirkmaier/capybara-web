@@ -6,7 +6,7 @@ spec: Claude exchange - export
 
 <p class="lede">Pick one folder that both the iPhone and Claude can reach. iCloud Drive works well.</p>
 
-1. Open Settings › **Claude exchange**.
+1. Open Settings › **Claude exchange**, or tap **Plan a block with Claude** on the **Plan** tab.
 2. Choose the folder, for example a new folder `Capybara-Claude` in iCloud Drive.
 3. Tap **Export now** once. From then on the app keeps the export up to date.
 
