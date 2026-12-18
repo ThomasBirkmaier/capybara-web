@@ -27,3 +27,5 @@ Open a block on the **Plan** tab, or the running block from the Progress tab, an
 | 1RM | Each main lift's estimate over the block |
 
 A finished block also gets a review: how each main lift's estimated 1RM changed, top sets that beat earlier blocks, the effect of the deload, and the block's rides.
+
+An earlier block lists what each session achieved: the lead lift's top set, its estimated 1RM and the change since last time, and a ride's time and average power. A tag appears only where something stands out: a best of a main lift, planned sets left out, sets short of their reps, or an RPE half a point or more above the plan. A session without a tag went as planned.
