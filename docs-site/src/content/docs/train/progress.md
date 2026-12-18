@@ -27,3 +27,5 @@ Open a block on the **Plan** tab, or the running block from the Progress tab, an
 | 1RM | Each main lift's estimate over the block |
 
 A finished block also gets a review: how each main lift's estimated 1RM changed, top sets that beat earlier blocks, the effect of the deload, and the block's rides.
+
+The review also shows what tired you. The **systemic load** card gives the block's load per training week (deload weeks left out) and, when your previous block can be compared, how much it changed. A bar splits the load into the three exercises that caused most of it and the rest. One line names the muscle groups with the most and the fewest hard sets. Tap the card for each week's load, stacked by those exercises with the planned load marked, and for the hard sets of every muscle group. A hard set's systemic load is the exercise's value, from 0.05 for a lateral raise to 1.0 for a squat, weighted by the set's RPE: 0.5 at RPE 7 up to 1.0 from RPE 9.5. It is the same weekly figure Claude reads.
