@@ -239,3 +239,9 @@ h1#_top{font-weight:300;letter-spacing:-.028em;text-wrap:balance}
 .cap-store img.dk{display:none}
 :root[data-theme="dark"] .cap-store img.lt{display:none}
 :root[data-theme="dark"] .cap-store img.dk{display:block}
+
+/* A screenshot strip in light and dark (Train › Colors, haptics and the Lock Screen). */
+.cap-shot img{width:100%;height:auto}
+.cap-shot img.dk{display:none}
+:root[data-theme="dark"] .cap-shot img.lt{display:none}
+:root[data-theme="dark"] .cap-shot img.dk{display:block}

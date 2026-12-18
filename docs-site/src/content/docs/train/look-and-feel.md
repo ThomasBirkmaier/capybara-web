@@ -18,6 +18,8 @@ Open Settings › **Appearance** and pick one of five schemes. Light and dark fo
 | **Moss** | Calm forest green, rides in rust |
 | **Ember** | Warm signal orange, rides in blue |
 
+<p class="cap-shot"><img class="lt" src="/capybara-web/docs/color-schemes-light.png" width="1596" height="652" loading="lazy" alt="Today in the five schemes, from left: Lavender, Graphite, Fjord, Moss and Ember."><img class="dk" src="/capybara-web/docs/color-schemes-dark.png" width="1596" height="652" loading="lazy" alt="Today in the five schemes in dark mode, from left: Lavender, Graphite, Fjord, Moss and Ember."></p>
+
 Each scheme brings its own app icon; iOS tells you when it changes. The new colors apply when you close Settings. While a session or a ride is open, the schemes can't be changed.
 
 On every chart a color means strength or ride, in the scheme's two data colors. Heart-rate and power zones keep the same colors in every scheme.
