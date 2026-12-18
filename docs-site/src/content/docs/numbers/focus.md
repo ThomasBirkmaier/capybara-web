@@ -10,12 +10,13 @@ You set the focus with Claude. It comes into the app as a plan file of the kind 
 
 ## Where you stand
 
-The Progress tab shows each entry against the focus:
+The Progress tab shows the focus as one card, with Claude's note as its title:
 
-| For | Shows |
-| --- | --- |
-| A main lift | The running 1RM estimate now, the best of the last six weeks, the best ever |
-| The bike | The FTP estimate, the 20-minute bests, the weekly target over twelve weeks |
+- Each weekly target as twelve small squares, filled for each week it was reached, and how many of the twelve.
+- Each main lift and the bike with a dot for build (green) or keep (grey), the value now, and one bar: now filled, the best so far pale, the floor and the goal as ticks with their numbers below. A value below the floor reads in orange with a down arrow; one whose last session is a while ago carries a clock.
+- The lifts and the bike outside the focus with their six-week trend.
+
+The info button shows when the focus was set and how the bar is read. Every row opens the lift's or the bike's page. With VoiceOver, each row is read as one sentence with all its values.
 
 ## Plans are checked against it
 
