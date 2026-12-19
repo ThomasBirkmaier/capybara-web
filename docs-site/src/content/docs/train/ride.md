@@ -31,6 +31,8 @@ Some power pedals keep only one Bluetooth connection. Close other apps that use 
 3. Ride. Each segment change sets the new watts. Stop pedalling for a moment and the trainer waits for you.
 4. Tap **Finish ride**. The ride is saved on its day with every second recorded.
 
+Before you start, the ride's page and its card on **Today** show the plan as a profile: one bar per segment, as wide as it lasts and as high as its watts, in the colour of its zone, with your FTP as a dashed line on the ride's page. Hold a finger on it and move along to read each segment: its name, when it comes in the ride, how long it lasts and its watts, cadence and heart rate. Lift the finger and the readout goes. Tap a segment to keep it shown; tap it again to hide it, or another to switch. With VoiceOver, swipe up or down on the profile to go through the segments; at the largest text sizes the ride's page lists them instead.
+
 A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped. While the phone is locked, the Lock Screen and the Dynamic Island show the running interval, the time left in it, its target and your power, but not your heart rate.
 
 ## Feel the interval changes
@@ -55,7 +57,7 @@ The limit is the segment's planned heart-rate target, else the start of heart-ra
 
 ## Heart-rate hold in zone 2
 
-A plan can ask the trainer to follow your heart rate instead of fixed watts: Claude marks an easy ERG segment of at least 20 minutes to *hold* a heart-rate range in % of your LTHR, such as 76–81 %. The ride day shows it with a **♥ Heart-rate hold** chip, a hatched part of the profile and the range in the table; on the ride, the segment's name carries **♥ HR hold** and a bar above the buttons says what the hold does.
+A plan can ask the trainer to follow your heart rate instead of fixed watts: Claude marks an easy ERG segment of at least 20 minutes to *hold* a heart-rate range in % of your LTHR, such as 76–81 %. The ride day shows it with a **♥ Heart-rate hold** chip, a hatched part of the profile and the range in the segment's readout; on the ride, the segment's name carries **♥ HR hold** and a bar above the buttons says what the hold does.
 
 The segment starts at the middle of its planned watts. From minute 8 the app predicts where your heart rate is heading, from the last minute's heart rate and the watts you just changed, and moves the target in 5 W steps: down once the prediction has stayed above the range for a minute, up once it has stayed below for 90 seconds. It never goes above 75 % of your FTP, nor more than 25 % below the start; at that floor it tells you once. A range narrower than 8 bpm is widened, since a tighter one makes the watts swing. Pedalling pauses and a gap in the ride make it wait a minute, and it only steps while the trainer holds ERG. **Off** keeps the current watts for the rest of the ride. The ride page lists each hold segment's start and last target.
 
