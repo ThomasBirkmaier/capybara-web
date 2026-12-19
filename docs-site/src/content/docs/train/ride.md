@@ -33,6 +33,8 @@ Some power pedals keep only one Bluetooth connection. Close other apps that use 
 
 Before you start, the ride's page and its card on **Today** show the plan as a profile: one bar per segment, as wide as it lasts and as high as its watts, in the colour of its zone, with your FTP as a dashed line on the ride's page. Hold a finger on it and move along to read each segment: its name, when it comes in the ride, how long it lasts and its watts, cadence and heart rate. Lift the finger and the readout goes. Tap a segment to keep it shown; tap it again to hide it, or another to switch. With VoiceOver, swipe up or down on the profile to go through the segments; at the largest text sizes the ride's page lists them instead.
 
+Feeling fresher or more tired than planned? Tap **Form** beside **Start ride** before you start. A sheet comes up halfway, so the profile stays in sight above it and follows each tap. Raise or lower all values together, or one value of your power profile on its own, in 1 % steps from −10 % to +10 %. The value the ride's hard work is written against comes first and is marked. **Reset** puts everything back to 0 %. The button shows the percentage for all values and turns to the accent colour once anything differs from 0 %; a dot means a single value was changed. The form applies to this ride only.
+
 A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped. While the phone is locked, the Lock Screen and the Dynamic Island show the running interval, the time left in it, its target and your power, but not your heart rate.
 
 ## Feel the interval changes
