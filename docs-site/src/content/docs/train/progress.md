@@ -36,4 +36,6 @@ Tap an exercise in a list for its charts: **Block** shows the block's plan again
 
 When a block ends, the same page opens as its review, with **Repeat block** below.
 
+In the list of earlier blocks, each block shows only its name and a small ring of how it went: strength sessions trained, rides trained, sessions missed (yellow) and sessions skipped (grey), each as long as its count. Days a block never reached before it ended stay empty. Open a block for the details.
+
 An earlier block lists what each session achieved: the lead lift's top set, its estimated 1RM and the change since last time, and a ride's time and average power. A tag appears only where something stands out: a best of a main lift, planned sets left out, sets short of their reps, or an RPE half a point or more above the plan. A session without a tag went as planned.
