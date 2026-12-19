@@ -25,7 +25,9 @@ Tap **Create weeks**. Each later week is one progression step harder than the on
 | Main lifts and variations | A higher target RPE |
 | Accessories | More weight, reps or sets, as the block says |
 
-Mark any week as **Deload**. It gets fewer sets, a lower target RPE and, if you choose, lighter weights. **Add week** appends one more week.
+Mark any week as **Deload**. It gets fewer sets, a lower target RPE and, if you choose, lighter weights. **Add week** appends one more week. A week's menu can delete it while nothing of it is trained; week 1 stays.
+
+Until the block starts, **Ride from the library** under a week plans a ride from the interval library on a free day of it. Once the block runs, an extra ride is started from the Ride tab and joins the week by itself.
 
 When you change an exercise on a day, the app offers to make the same change in every later week that isn't trained yet.
 
