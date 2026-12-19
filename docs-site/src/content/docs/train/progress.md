@@ -19,7 +19,7 @@ Every chart over days, sessions or a ride can be read exactly: touch and hold it
 
 ## A block at a glance
 
-Open the running block from the Progress tab, or **Block review** on an earlier block, and you see one page: when the block ran, its weeks and its planned sessions a week, then four tiles. Each tile shows one figure that holds for any block, however many lifts or training days a week it has. Tap a tile for the list behind it.
+Open the running block from the Progress tab, or **Block review** in the ••• menu of an earlier block, and you see one page: when the block ran, its weeks and its planned sessions a week, then four tiles. Each tile shows one figure that holds for any block, however many lifts or training days a week it has. Tap a tile for the list behind it.
 
 | Tile | Shows | Behind it |
 | --- | --- | --- |
