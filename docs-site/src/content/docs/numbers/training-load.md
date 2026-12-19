@@ -28,6 +28,18 @@ Each day's load feeds two running averages:
 | Fatigue | 7 days | What you did lately |
 | Form | Fitness − fatigue | Positive when you're fresh |
 
+## The Load page
+
+Progress › Load › Details shows the load over 6 weeks, 6 months, a year or everything.
+
+- **Bars** are your mean load per day over each day (6 weeks), week (6 months, a year) or month (everything), strength and ride stacked. The newest bar is paler, because it is still running.
+- **The line** is fitness, the same daily load averaged over 42 days, so bars and line share one axis.
+- **The strip** under the bars shows your blocks, the running one darker and deloads in blue.
+- Touch the chart to read a bar: strength, ride, fitness, fatigue and form.
+- The ⓘ next to the title explains how the load is counted.
+
+**Blocks compared** shows the last four blocks in four tiles: load per week, ride per week, and the best 20 and 5 minutes of every ride in the block. Each tile shows the chosen block's figure and its change against the block before. Tap a block's column to choose it. A block that started less than a week ago shows no change yet.
+
 ## Example
 
 Alex lifts for 60 minutes at a mean RPE 8: 8 × 60 ÷ 6 = 80. The next day an hour's ride at NP 200 W with an FTP of 250 W: 1 × 0.8² × 100 = 64.
