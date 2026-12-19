@@ -23,7 +23,7 @@ Open the running block from the Progress tab, or **Block review** in the ••�
 
 | Tile | Shows | Behind it |
 | --- | --- | --- |
-| Done | Sessions done out of all, one square per session and week | Each week's sessions, the skipped ones, the share of planned sets done, sets with full reps, extra work, and the rides |
+| Done | Sessions done out of all, one square per session and week | Each week's sessions, the skipped ones, the share of planned sets done, sets with full reps, extra work, and the rides. Tap a week to open the block's sessions on the Plan tab |
 | Stronger | How many exercises got stronger, main lifts with their variations apart from accessories | Each exercise from the first to the last session, largest change first, then the block's bests, what the deload did and the bike's threshold and efficiency |
 | Effort vs. plan | How much harder or easier than planned your sets felt: logged minus planned RPE, the mean over every rated set, again for the two groups apart | The difference week by week and per exercise |
 | Load | The systemic load per training week | What tired you, week by week and per muscle |
