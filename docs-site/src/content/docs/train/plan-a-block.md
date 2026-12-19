@@ -33,6 +33,8 @@ When you change an exercise on a day, the app offers to make the same change in 
 
 A new block stays a draft and never starts by itself. Tap **Schedule block**, and it starts on its first day. While nothing of it is trained, **Back to draft** takes it back.
 
+While it runs, **Today** shows the week under **This week**, with a card below it for the block's weeks and how far you are; tap it to open the block on the Plan tab.
+
 A block closes by itself once every day is trained or skipped. **Close block** and **Reopen block** do it by hand.
 
 ## Next time

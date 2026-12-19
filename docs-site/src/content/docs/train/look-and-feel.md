@@ -1,6 +1,6 @@
 ---
-title: Colors, haptics and the Lock Screen
-description: Five color schemes, taps you can feel, and your rest and ride on the Lock Screen.
+title: Colors, haptics and your screens
+description: Five color schemes, taps you can feel, your rest and ride on the Lock Screen, and your week on the Home Screen.
 spec: Units, numbers and look
 ---
 
@@ -32,3 +32,7 @@ The phone confirms what you do by touch, never as a running buzz: a firm tap for
 
 - **Rest**: the time left, what comes next, and buttons to add or take 15 seconds or skip.
 - **Ride**: the running interval, the time left in it, its target and your power. Heart rate stays off the Lock Screen.
+
+## On the Home Screen
+
+Add the **This week** widget, small or medium, from the Home Screen's widget gallery. It shows the days of the current week, Monday first, each marked as done, still to do, missed, skipped or free, with today marked, and names your next session with its planned start time. The medium size adds the strength and ride symbols to the days. It draws in your color scheme, and a tap opens **Today**. The app hands the widget only the week's days and sessions, as a file that stays on the phone.
