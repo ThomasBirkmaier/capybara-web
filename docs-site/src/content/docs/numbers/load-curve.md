@@ -10,7 +10,7 @@ spec: 1RM and learning the athlete
 
 Some athletes manage more reps at a given share of their 1RM than the table says, some fewer. Once a main lift has 20 measured training days, the app bends the table to what you really do. A single at RPE 10 stays at your 1RM.
 
-All loads and estimates of that lift then go through your own curve.
+All loads and estimates of that lift then go through your own curve. Which curve a lift uses, and how far yours bends, is behind the ⓘ of its **Estimated 1RM** chart.
 
 ## Variation factors
 
