@@ -24,7 +24,7 @@ Don't test it. Take a recent hard set, for example 100 kg for 5 reps at RPE 8, a
 
 Only if you ride.
 
-1. On **Today**, tap the gear to open **Settings**, then tap **Power profile**.
+1. Open the **Progress** tab and tap **Bike**. Under **Power profile**, tap **Enter values**. Once you have values, the pencil beside **Today** opens them again.
 2. Enter all four values in watts, as in the table below. **Save** stays off until every one is filled.
 3. Optionally add your **Maximum heart rate** and your **Lactate threshold heart rate (LTHR)** for heart-rate zones.
 4. Set the **Test date** and tap **Save**.
