@@ -14,7 +14,7 @@ spec: Strength session
 4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Add or take 15 seconds, or skip it, also from the Lock Screen. A light tap tells you when 10 seconds are left, and another when the rest is over.
 5. After the last set, the app offers to **Finish**.
 
-A summary follows: the first main lift's top set and its estimated 1RM, whether the plan was met, the time and your hard sets.
+The finished day then shows everything on one page: whether the plan was met, the time and your hard sets, then each exercise with its sets. Each card looks like the planned day's, with weight, reps and RPE per set, and a ✓ for each set you did; where a set differed from the plan, the plan stands in small print under it. A main lift's card ends with its estimated 1RM and the change since last time.
 
 ## Change things in the gym
 
