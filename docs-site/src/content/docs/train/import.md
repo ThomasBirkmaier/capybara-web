@@ -11,7 +11,7 @@ spec: Imported activities
 Pair the Edge once, then load its rides whenever you come home.
 
 1. Open Settings › Devices › **Bike computer** and tap **Search for a Garmin Edge**. Tap your Edge in the list. It is found also while Garmin Connect is connected to it, so you don't need to unpair it there.
-2. After a ride, open Settings › **Import activities** and tap **Load from** and your Edge's name.
+2. After a ride, open Ride › **All rides**, tap the import button in the bar, then **Load from** and your Edge's name.
 3. Keep the Edge switched on and close to the phone. The app looks at every file on the Edge, about a minute, then loads the rides you don't have yet. You can leave the app meanwhile.
 4. Check the preview and import.
 
@@ -21,13 +21,15 @@ Nothing on the Edge changes: the app deletes nothing and marks nothing as synced
 
 ## Activity files
 
-1. Open Settings › **Import activities**.
+1. Open Ride › **All rides** and tap the import button in the bar.
 2. Pick FIT, GPX or TCX files, or a whole Strava archive.
 3. Check the preview, oldest first, and import.
 
 An activity that starts within two minutes of one you already have, with a similar length, counts as a duplicate and is left out. A ride recorded on two devices counts once.
 
-An imported ride gets its own page with its curves, its bests against earlier rides, other rides on the same route, and a map.
+An imported ride joins your rides on the Ride tab and gets its own page with its curves, its bests against earlier rides, other rides on the same route, and a map.
+
+Runs, walks, hikes and other sports come in with their figures only. Once you have one, **All rides** shows **Rides** and **All** above the search: **All** lists them among your rides by month, each with its sport's symbol.
 
 When other rides share its route, **History of this route** shows how they developed and lets you tick two of them to compare their power, heart rate and cadence kilometre by kilometre. Rides count as the same route only when they took the same roads; a short detour of up to 1 km is fine.
 
