@@ -12,7 +12,7 @@ spec: 1RM and learning the athlete
 2. Scroll down to **Working 1RM** and tap the plus (**Add 1RM**).
 3. Enter your **One-rep max** and its **Effective date**, then **Save**. Tap an entry to correct it; touch and hold it to delete it.
 
-Do this for squat, bench press and deadlift. Under **History**, **All exercises** › **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
+Do this for squat, bench press and deadlift. Under **History**, **Exercises** › **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
 
 A new value applies from its date on. Past trainings keep the value that was valid then. The **Unit** (kilograms or pounds) and the **Weight step** are under Settings › **Training**.
 
