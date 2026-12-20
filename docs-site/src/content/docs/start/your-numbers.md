@@ -12,7 +12,7 @@ spec: 1RM and learning the athlete
 2. Scroll down to **Working 1RM** and tap the plus (**Add 1RM**).
 3. Enter your **One-rep max** and its **Effective date**, then **Save**. Tap an entry to correct it; touch and hold it to delete it.
 
-Do this for squat, bench press and deadlift. Under **History**, **All exercises** › **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
+Do this for squat, bench press and deadlift. Under **History**, **Exercises** › **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
 
 A new value applies from its date on. Past trainings keep the value that was valid then. The **Unit** (kilograms or pounds) and the **Weight step** are under Settings › **Training**.
 
@@ -24,7 +24,7 @@ Don't test it. Take a recent hard set, for example 100 kg for 5 reps at RPE 8, a
 
 Only if you ride.
 
-1. On **Today**, tap the gear to open **Settings**, then tap **Power profile**.
+1. Open the **Progress** tab and tap **Bike**. Under **Power profile**, tap **Enter values**. Once you have values, the pencil beside **Today** opens them again.
 2. Enter all four values in watts, as in the table below. **Save** stays off until every one is filled.
 3. Optionally add your **Maximum heart rate** and your **Lactate threshold heart rate (LTHR)** for heart-rate zones.
 4. Set the **Test date** and tap **Save**.
@@ -39,7 +39,7 @@ Only if you ride.
 Take the values from a power test, for example from your training app. Rides before the test date keep the values of their time.
 
 :::tip[No test yet?]
-Estimate all four. A rough guess is better than an empty field, and the app needs every value to work out your targets. Your best power over about 5 s, 1 min and 5 min from any hard ride gives the first three, and about 95 % of a hard 20-minute effort gives your FTP. Then import your past rides under Settings › **Import activities**. The power profile then shows **From your rides**: your best 20 minutes of the last 90 days give a lower bound for your FTP. With heart rate on enough steady rides, the app places it more closely and offers **Use … W as FTP**. See [FTP, MAP and LTHR](/capybara-web/docs/numbers/power-profile/).
+Estimate all four. A rough guess is better than an empty field, and the app needs every value to work out your targets. Your best power over about 5 s, 1 min and 5 min from any hard ride gives the first three, and about 95 % of a hard 20-minute effort gives your FTP. Then import your past rides: on the Ride tab, open **All** next to **Recent rides** and tap the import button in the bar. The power profile then shows **From your rides**: your best 20 minutes of the last 90 days give a lower bound for your FTP. With heart rate on enough steady rides, the app places it more closely and offers **Use … W as FTP**. See [FTP, MAP and LTHR](/capybara-web/docs/numbers/power-profile/).
 :::
 
 ## Then
