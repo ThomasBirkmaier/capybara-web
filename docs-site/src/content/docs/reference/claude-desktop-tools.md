@@ -11,7 +11,7 @@ spec: MCP server for Claude Desktop
 | `planning_guide` | The planning guide, or one of its topics |
 | `format_doc` | A format description, or one section of it |
 | `list_athletes` | Your own profile and every coached athlete |
-| `export_status` | When the app last exported, and the plans waiting, imported or rejected |
+| `export_status` | When the app last exported, the plans waiting, imported or rejected, and what a coach would bring up now |
 | `profile` | 1RMs and their estimates, power profile, load curves, blocks, recent rides |
 | `focus` | The focus in force and where you stand against it |
 | `week_details` | One week with its days, exercises and rides; each ride with its target in watts and the last ride of the same workout |
@@ -24,6 +24,7 @@ spec: MCP server for Claude Desktop
 | `list_activities` | Imported activities, such as a Strava archive |
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
+| `session_review` | One session against its plan: sets, first-set RPE against plan, the day's best e1RM next to the estimate, length; for a ride time in target, turn-down, brake and RPE |
 | `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
 | `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 % |
 | `patch_plan` | Changes a draft in single places and checks it again |
