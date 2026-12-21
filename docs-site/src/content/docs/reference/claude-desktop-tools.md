@@ -24,7 +24,7 @@ spec: MCP server for Claude Desktop
 | `list_activities` | Imported activities, such as a Strava archive |
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
-| `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
+| `coach_notes`, `update_coach_notes` | Read and change the coach notebook and its journal; reading shows only what still counts today, with each entry's age, and names the complaints to ask about |
 | `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 % |
 | `patch_plan` | Changes a draft in single places and checks it again |
 | `save_plan` | Saves a checked draft into `Plans/` |
