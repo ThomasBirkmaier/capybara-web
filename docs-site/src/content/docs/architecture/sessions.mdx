@@ -21,5 +21,6 @@ Logging a set, detecting a personal record, finishing, reopening and skipping ar
 - The app uses the standard Bluetooth services for power, cadence, heart rate and smart trainers, so it works with any device that offers them.
 - The recorder is driven by the ride's elapsed time, not by a timer. A late tick fills the seconds it missed, a doubled tick records nothing twice, and seconds after a long gap stay empty instead of repeating an old value.
 - The sensor hub keeps going with the screen locked. If iOS ends the app during a ride, Bluetooth relaunches it, and the launch picks the ride up where it was.
+- Every save of the recording moves one local notification 2 minutes ahead (`RideWatchdog`). As long as the app lives it never comes; once the app is gone it tells the rider. A ride that loses the stopwatch to another ride is saved as ridden, never thrown away, once it ran a minute.
 - In ERG mode the trainer holds the planned watts. The pedals measure a little differently from the trainer, so the target sent to the trainer is nudged slowly until the pedals show the plan.
 - A virtual trainer that behaves like a real one (control has to be requested, the brake lags, the flywheel coasts) rides whole rides in tests in milliseconds.
