@@ -29,7 +29,7 @@ Mark any week as **Deload**. It gets fewer sets, a lower target RPE and, if you 
 
 The block's page shows each week as a card of its sessions in date order, marked as in **This week**: a full circle when done (its name in grey), a ring when planned, yellow when missed, crossed out when skipped.
 
-Until the block starts, **Add ride** in a week's ⋯ menu plans a ride from the interval library on a free day of it; touch and hold a planned ride to swap or remove it. Under each planned library ride, **Build-up** shows its target in watts and raises or lowers just that ride in 1 % steps from −20 % to +10 %; a ride rises only where you set it, never because of its week. Once the block runs, an extra ride is started from the Ride tab and joins the week by itself.
+Until the block starts, **Add ride** in a week's ⋯ menu plans a ride from the interval library on a free day of it; touch and hold a planned ride to swap or remove it. A ride's watts come from the plan and rise only where the plan sets it, never because of its week; to adjust one, open it and use **Form** beside Start. Once the block runs, an extra ride is started from the Ride tab and joins the week by itself.
 
 When you change an exercise on a day, the app offers to make the same change in every later week that isn't trained yet.
 
