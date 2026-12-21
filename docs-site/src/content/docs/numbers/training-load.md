@@ -40,6 +40,16 @@ Progress › Load › Details shows the load over 6 weeks, 6 months, a year or e
 
 **Blocks compared** shows the last four blocks in four tiles: load per week, ride per week, and the best 20 and 5 minutes of every ride in the block. Each tile shows the chosen block's figure and its change against the block before. Tap a block's column to choose it. A block that started less than a week ago shows no change yet.
 
+## Planned load
+
+Before Claude saves a plan, the Claude Desktop extension works out the same load for the planned days, so a new week can be held against the last ones:
+
+- **A strength day** takes the time to your first set plus your usual gap between sets for each set, both from your last sessions, and counts its mean planned RPE × those minutes ÷ 6.
+- **A ride** counts its planned hours × (NP ÷ FTP)² × 100, with NP from the target watts of its segments.
+- **The last four weeks** are the finished weeks before the plan; the week still running stays out.
+
+These are numbers for the conversation, not rules: the plan gets no warning from them.
+
 ## Example
 
 Alex lifts for 60 minutes at a mean RPE 8: 8 × 60 ÷ 6 = 80. The next day an hour's ride at NP 200 W with an FTP of 250 W: 1 × 0.8² × 100 = 64.

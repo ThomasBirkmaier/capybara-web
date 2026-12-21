@@ -25,7 +25,7 @@ spec: MCP server for Claude Desktop
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
 | `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
-| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 % |
+| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 %; adds the numbers around a plan without judging them: per week hard and free days and the planned load against the last four weeks, each day's minutes and load, heavy legs next to a hard ride on the same or the next day, the days since the last session, and the main-lift sets in kg |
 | `patch_plan` | Changes a draft in single places and checks it again |
 | `save_plan` | Saves a checked draft into `Plans/` |
 
