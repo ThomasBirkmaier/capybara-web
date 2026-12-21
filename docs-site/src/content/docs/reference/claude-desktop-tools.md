@@ -14,13 +14,13 @@ spec: MCP server for Claude Desktop
 | `export_status` | When the app last exported, and the plans waiting, imported or rejected |
 | `profile` | 1RMs and their estimates, power profile, load curves, blocks, recent rides |
 | `focus` | The focus in force and where you stand against it |
-| `week_details` | One week with its days, exercises and rides; each ride with its target in watts and the last ride of the same workout |
+| `week_details` | One week with its days, exercises and rides; each ride with its target in watts and the last ride of the same workout; the two days before and after the week from any block, imported activities, and sessions missed in the week before, with a mark for leg days |
 | `ride_templates` | The interval library, with the template a variant is based on |
-| `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend |
+| `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend; whether a strength session came before a ride, the first segment's watts and heart rate, and how to read a ride you turned down |
 | `list_exercises` | The exercise library with muscle shares, systemic load, factors and 1RMs; search by name or muscle group |
 | `exercise_history` | One exercise's sets and estimates over a period |
 | `weekly_series` | The weekly figures behind the statistics, with hard sets per muscle and the systemic load per week |
-| `training_load` | Load, fitness, fatigue and form for strength and bike |
+| `training_load` | Load, fitness, fatigue and form for strength and bike (form measures load, not readiness) |
 | `list_activities` | Imported activities, such as a Strava archive |
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
