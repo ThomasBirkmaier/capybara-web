@@ -24,6 +24,8 @@ Each scheme brings its own app icon; iOS tells you when it changes. The new colo
 
 On every chart a color means strength or ride, in the scheme's two data colors. Heart-rate and power zones keep the same colors in every scheme.
 
+Every scheme keeps text readable in light and dark mode (at least 4.5:1, charts at least 3:1). With **Increase Contrast** on (iOS Settings › Accessibility › Display & Text Size), quiet marks such as chevrons turn darker and the lines between rows and around cards get stronger.
+
 ## Feel it
 
 The phone confirms what you do by touch, never as a running buzz: a firm tap for a logged set, a success when an exercise is done, a light tap when 10 seconds of rest are left. On the bike, taps count down to the next interval. See [Ride on a smart trainer](/capybara-web/docs/train/ride/#feel-the-interval-changes). The taps follow the iPhone's own haptics setting.
