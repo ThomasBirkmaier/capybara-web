@@ -10,7 +10,7 @@ Your training data stays in a local store on the phone. There is no account and 
 | Calendar | Training days as events | You tap *Add to Calendar* |
 | PDF | A block as a document | You export it |
 | Strava | A ride as a FIT file | You tap *Send to Strava* |
-| Image | A ride's summary | You tap *As image* or *Save to Photos* |
+| Image | A ride's summary | You tap *As image* or *Save to Photos* in a ride's ⋯ menu |
 | Claude | An export into a folder you pick | You set up the exchange |
 | Backup | A complete backup into a folder you pick | After every session, once you pick the folder |
 

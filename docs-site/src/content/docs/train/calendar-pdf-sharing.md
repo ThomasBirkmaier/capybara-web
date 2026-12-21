@@ -21,5 +21,5 @@ The app keeps the entries in step: a moved day moves its entry, a skipped day is
 | From | Tap | You get |
 | --- | --- | --- |
 | A ride | **Send to Strava** | A FIT file through the share sheet |
-| A ride | **As image** or **Save to Photos** | The ride's summary as a picture |
+| A ride | **As image** or **Save to Photos** in the ⋯ menu | The ride's summary as a picture |
 | A strength day | **Send to Strava** | A FIT workout with every done set |
