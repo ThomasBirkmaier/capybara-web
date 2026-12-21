@@ -19,11 +19,12 @@ spec: MCP server for Claude Desktop
 | `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend |
 | `list_exercises` | The exercise library with muscle shares, systemic load, factors and 1RMs; search by name or muscle group |
 | `exercise_history` | One exercise's sets and estimates over a period |
-| `weekly_series` | The weekly figures behind the statistics, with hard sets per muscle and the systemic load per week |
+| `weekly_series` | The weekly figures behind the statistics, with each main lift's running 1RM estimate and its band, hard sets per muscle and the systemic load per week |
 | `training_load` | Load, fitness, fatigue and form for strength and bike |
 | `list_activities` | Imported activities, such as a Strava archive |
 | `list_blocks` | All blocks with their status |
-| `block_review` | Plan against actual for one block |
+| `block_review` | Plan against actual for one block, each main lift's estimate from start to end as on the block page, and for the running block the signs for a deload as plain figures |
+| `compare_blocks` | Every block side by side: kind, effort, sessions, hard sets per week and how each lift's estimate moved |
 | `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
 | `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 % |
 | `patch_plan` | Changes a draft in single places and checks it again |
