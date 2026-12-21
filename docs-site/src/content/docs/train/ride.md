@@ -51,6 +51,10 @@ Each of the three cards answers one question with a small graph beside the numbe
 
 A finished column never changes. Nothing scrolls, and only the newest column grows. A free ride's graph starts at 30 minutes wide and widens as you ride. Its cadence covers the last 10 minutes.
 
+Above the cards, the interval card shows the whole ride as a strip in the same zone colours as Today and the library, with the ridden part faded, and the running interval's progress bar in its zone's colour.
+
+Want only the cards on the screen? Pull them far down or far up past their edge. A light tap tells you it's far enough; let go, and the bar at the top with Back, the ride time, End and the device rings slides away, and so do Pause and Skip at the bottom. Pull once more to bring them back. Hints that need an answer, such as the form hint or Undo after a skip, and a lost device always stay.
+
 ## Heart-rate brake on long easy rides
 
 In an ERG segment of at least 20 minutes below 75 % of your FTP, the app keeps you in zone 2 as your heart rate drifts up over a long ride. Once your heart rate (as a 60-second mean) has stayed at or above the zone 2 limit for 2 minutes, the target drops by 5 W, and again 2 minutes later if it is still high. When your heart rate has stayed at least 5 bpm below the limit for 3 minutes, the watts come back in 5 W steps. The first 5 minutes of a segment are left alone, the target never goes above the plan, and never more than 15 % below it; there the app tells you once that your heart rate stays high.
