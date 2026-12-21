@@ -14,7 +14,7 @@ spec: MCP server for Claude Desktop
 | `export_status` | When the app last exported, and the plans waiting, imported or rejected |
 | `profile` | 1RMs and their estimates, power profile, load curves, blocks, recent rides |
 | `focus` | The focus in force and where you stand against it |
-| `week_details` | One week with its days, exercises and rides |
+| `week_details` | One week with its days, exercises and rides; each ride with its target in watts and the last ride of the same workout |
 | `ride_templates` | The interval library, with the template a variant is based on |
 | `ride_history` | How the rides of one workout went: time in target, heart rate, cadence, decoupling, the heart-rate brake and the trend |
 | `list_exercises` | The exercise library with muscle shares, systemic load, factors and 1RMs; search by name or muscle group |
@@ -25,7 +25,7 @@ spec: MCP server for Claude Desktop
 | `list_blocks` | All blocks with their status |
 | `block_review` | Plan against actual for one block |
 | `coach_notes`, `update_coach_notes` | Read and change the coach notebook |
-| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week |
+| `validate_plan` | Checks a plan with the app's own rules and keeps it as a draft; sums a block plan's hard sets per muscle and systemic load per week; lists each ride with its target in watts against the last ride of the same workout and warns at a rise of more than 3 % |
 | `patch_plan` | Changes a draft in single places and checks it again |
 | `save_plan` | Saves a checked draft into `Plans/` |
 
