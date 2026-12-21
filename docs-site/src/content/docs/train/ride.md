@@ -37,6 +37,12 @@ Feeling fresher or more tired than planned? Tap **Form** beside **Start ride** b
 
 A locked screen, a lost sensor or a relaunch does not lose the ride. The app picks it up where it stopped. While the phone is locked, the Lock Screen and the Dynamic Island show the running interval, the time left in it, its target and your power, but not your heart rate.
 
+### If the app is closed during a ride
+
+The recording is saved every 10 seconds. If the app is closed by accident, crashes or is ended by iOS, at most those seconds are lost. While a ride runs with a sensor connected, the phone tells you within 2 minutes that the ride isn't being recorded. Open the app and pedal: the ride goes on, and the time it was closed counts as a pause.
+
+If you start another ride while one is still open, the open one is saved as ridden with what it recorded so far, after you confirm. Only a ride shorter than a minute is dropped.
+
 ## Feel the interval changes
 
 You don't have to watch the clock. Three light taps count down the last 3 seconds of an interval (only for intervals of at least 10 seconds), and as the next one begins you feel a firm tap if it is harder and a soft one if it is easier. After 10 seconds outside your power or cadence target the phone warns you once, and again only after you were back on target. Nothing buzzes in a rhythm. The taps follow the iPhone's own haptics setting.
