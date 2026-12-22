@@ -10,6 +10,7 @@ It holds current complaints, your usual work week, standing agreements, decision
 
 - Claude writes it with the Claude Desktop extension into `Coach/coach-notes.json` of the exchange folder. Entries are as long as they need to be; the app shows long ones shortened, with **More**.
 - The **journal** holds dated notes in Claude's own words: how a session or a week went, how you felt, a pain level, a missed or moved session and why.
+- A decision can also set a limit Claude's tools check for it: the most watts for a ride workout, or the most kg or RPE for an exercise. Claude then sees every session and every plan that goes over it, instead of having to remember the decision.
 - The app only reads it and shows it as **Coach notes** on the Plan tab, and on a coached athlete's screen. Entries Claude changed since you last looked are marked **Changed**. A decision that changes the running plan but isn't in it yet is marked **Not in plan yet** and listed first, until Claude saves the plan that carries it.
 
 ## Old notes stop counting
