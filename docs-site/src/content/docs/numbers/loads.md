@@ -22,10 +22,16 @@ Alex's squat 1RM is 140 kg. The plan says 5 reps at RPE 8, which is 7 reps to fa
 
 140 kg × 0.811 = 113.5 kg. The app suggests a range around it, rounded to Alex's weight step.
 
+## Later sets at the same RPE
+
+An RPE 8 in the fifth set is a lighter weight than an RPE 8 in the first: the sets before have tired you. So every set with a target RPE counts the sets of the same exercise before it that day, and each one carries about 2 % less. In the example, 3 × 5 at RPE 8 becomes about 113.5, 111 and 109 kg. Ramp-up sets without an RPE don't count.
+
+Want the same weight in every set? Plan the RPE rising, by about half a point per set. Once a lift has enough sets rated one by one, the app learns your own value (see [Load curve](/capybara-web/docs/numbers/load-curve/)).
+
 ## Variations
 
 A variation such as Pause Squat has a 1RM factor. Its 1RM is the main lift's 1RM times the factor, and its weights follow from the table like a main lift's. The app [learns the factor](/capybara-web/docs/numbers/load-curve/) from your sets.
 
-## When the first set feels off
+## When the sets feel off
 
-When a main lift's first set was clearly harder or easier than planned, by one RPE point or more, the app suggests a lighter or heavier weight for the open sets. It only changes them if you take the suggestion.
+After every logged set of a main lift or variation, the app compares it with how it was planned. When the sets so far were clearly harder or easier, it suggests a lighter or heavier weight for the open sets. One weak set moves the weight by at most one step, often by none, so a set lost to technique doesn't force a big drop; a second set that says the same moves it further. It only changes the sets if you take the suggestion, and **No** ends the hints for that exercise.

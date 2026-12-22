@@ -41,7 +41,15 @@ A locked screen, a lost sensor or a relaunch does not lose the ride. The app pic
 
 The recording is saved every 10 seconds. If the app is closed by accident, crashes or is ended by iOS, at most those seconds are lost. While a ride runs with a sensor connected, the phone tells you within 2 minutes that the ride isn't being recorded. Open the app and pedal: the ride goes on, and the time it was closed counts as a pause.
 
-If you start another ride while one is still open, the open one is saved as ridden with what it recorded so far, after you confirm. Only a ride shorter than a minute is dropped.
+If you start another ride while one is still open, the open one is saved as ridden with what it recorded so far, after you confirm. Only a ride shorter than a minute is dropped. A ride ends where its clock stopped, not when you save its summary later.
+
+### Ride a saved ride again
+
+Reopen a ride you finished and tap **Start ride**: the app asks **Ride it again?**, since saving the new ride replaces the one saved before. Until then the saved ride stays. Discard the new start, or let another ride take over before the new one has gone as long as the saved one, and the saved ride is back as it was, with its targets and form.
+
+### Ridden without the app
+
+Rode the planned ride outside? Tick it off with **Log ride** on its page. Typed in a day later, it still lands on its own day, at its planned start or at noon. Once the bike computer's recording of that ride is imported too, in either order, it counts as one ride. **Log ride** isn't offered while the ride is under way; end it on its own screen, which keeps the recording.
 
 ## Feel the interval changes
 
