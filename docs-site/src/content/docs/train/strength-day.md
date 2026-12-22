@@ -21,7 +21,7 @@ The finished day then shows everything on one page: whether the plan was met, th
 | You want to | Do this |
 | --- | --- |
 | Do a different exercise | **Replace exercise…** before its first set |
-| Do one more exercise | **Add exercise**, it goes last |
+| Do one more exercise | The **+** next to **Open**, it goes last |
 | Leave an exercise out | **Skip exercise**, sets already logged stay |
 | Do one more set | **Add set** copies the one before |
 | Fix a logged set | **Reopen set** |
