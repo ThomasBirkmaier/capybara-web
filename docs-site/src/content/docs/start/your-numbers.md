@@ -14,10 +14,10 @@ spec: 1RM and learning the athlete
 
 Do this for squat, bench press and deadlift. On **Exercises**, the **+** at the top › **Track another exercise** gives any other lift its own 1RM, weight suggestions and record detection.
 
-A new value applies from its date on. Past trainings keep the value that was valid then. The **Unit** (kilograms or pounds) and the **Weight step** are under Settings › **Training**.
+A new value applies from its date on. Past sessions keep the value that was valid then. The **Unit** (kilograms or pounds) and the **Weight step** are under Settings › **Training**.
 
 :::tip[Don't know your max?]
-Don't test it. Take a recent hard set, for example 100 kg for 5 reps at RPE 8, and read the 1RM off the [RPE table](/capybara-web/docs/numbers/loads/). A careful guess is enough. After a few training days, the app estimates your 1RM from your sets and offers it before a training with **Use estimate**. See [Your running 1RM](/capybara-web/docs/numbers/one-rep-max/).
+Don't test it. Take a recent hard set, for example 100 kg for 5 reps at RPE 8, and read the 1RM off the [RPE table](/capybara-web/docs/numbers/loads/). A careful guess is enough. After a few training days, the app estimates your 1RM from your sets and offers it before a session with **Use estimate**. See [Your running 1RM](/capybara-web/docs/numbers/one-rep-max/).
 :::
 
 ## Your power profile

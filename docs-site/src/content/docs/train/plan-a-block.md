@@ -42,7 +42,7 @@ A new block stays a draft and never starts by itself. Tap **Schedule block**, an
 
 While it runs, **Today** shows the week under **This week**, with a card below it for the block's weeks and how far you are; tap it to open the block on the Plan tab.
 
-A block closes by itself once every day is trained or skipped. **Close block** and **Reopen block** do it by hand.
+A block closes by itself once every day is trained or skipped. **Close block** in its ⋯ menu ends it earlier and takes the sessions still to come out of your calendar. **Reopen** in an earlier block's ⋯ menu opens it again.
 
 ## Next time
 

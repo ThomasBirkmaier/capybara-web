@@ -10,7 +10,7 @@ spec: Calendar
 
 **Add to Calendar** on a day, or **Add week to calendar**, puts training days into a calendar you pick, at a time you choose, or as all-day entries. A session that Claude gave its own start time lands at that time.
 
-The app keeps the entries in step: a moved day moves its entry, a skipped day is marked, and a finished day gets its real time, from the moment you tapped Start to your last logged set (a ride: its recording), and a list of what you did.
+The app keeps the entries in step: a moved day moves its entry, a skipped day is marked, and a finished day gets its real time, from the moment you tapped Start to your last logged set (a ride: its recording), and a list of what you did. Deleting a session, a week or a block removes its entries, and closing a block removes those of its sessions still to come.
 
 ## PDF
 

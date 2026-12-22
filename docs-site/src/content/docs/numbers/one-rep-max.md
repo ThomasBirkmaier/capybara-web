@@ -30,4 +30,4 @@ Once the estimate rests on three training days in four weeks, a set counts as a 
 
 ## A block's 1RMs
 
-A block freezes the 1RMs valid at its start and plans with them, unless you take over a new one during the block.
+A block freezes the 1RMs valid at its start and plans with them, unless you take over a new one during the block. Until you log something in it, it follows a 1RM you enter, correct or delete. A value that a plan from Claude set for the block stays.
