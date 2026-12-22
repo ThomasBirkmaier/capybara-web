@@ -19,4 +19,6 @@ Block and week plans and revisions can give a session a start time, such as 18:3
 
 Block and week plans and revisions may also adjust the 1RM factors of variations and, for any lifting exercise, its systemic load and muscle shares. These values never change on their own: Claude suggests them with a reason, and the preview lists every change, old and new, before you confirm.
 
+In a block plan or a revision, Claude may write lighter rows before the work sets of an exercise without an RPE, with their weight in kg. In the session such a row starts without an RPE and is logged without one unless you pick one, and it doesn't count as a set before the work sets.
+
 The exact format is in [File formats](/capybara-web/docs/reference/file-formats/).
