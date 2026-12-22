@@ -1,6 +1,6 @@
 ---
 title: Colors, haptics and your screens
-description: Five color schemes, taps you can feel, your rest and ride on the Lock Screen, and your week on the Home Screen.
+description: Five color schemes, taps you can feel, today's session one tap away on the Lock Screen, and your week on the Home Screen.
 spec: Units, numbers and look
 ---
 
@@ -28,12 +28,24 @@ Every scheme keeps text readable in light and dark mode (at least 4.5:1, charts 
 
 ## Feel it
 
-The phone confirms what you do by touch, never as a running buzz: a firm tap for a logged set, a success when an exercise is done, a light tap when 10 seconds of rest are left. On the bike, taps count down to the next interval. See [Ride on a smart trainer](/capybara-web/docs/train/ride/#feel-the-interval-changes). The taps follow the iPhone's own haptics setting.
+The phone confirms what you do by touch, never as a running buzz: a firm tap for a logged set, a success when an exercise is done, a light tap when 10 seconds of rest are left. A chart you read with your finger clicks from point to point, and a row you swipe clicks where letting go acts. On the bike, taps count down to the next interval. See [Ride on a smart trainer](/capybara-web/docs/train/ride/#feel-the-interval-changes). The taps follow the iPhone's own haptics setting.
 
 ## On the Lock Screen
 
+While you train, the Lock Screen and the Dynamic Island show:
+
 - **Rest**: the time left, what comes next, and buttons to add or take 15 seconds or skip.
 - **Ride**: the running interval, the time left in it, its target and your power. Heart rate stays off the Lock Screen.
+
+Before you train, one tap opens today's session. Pick the way that suits you:
+
+| Add this | Where |
+| --- | --- |
+| The control **Today's session** | The Lock Screen's buttons, Control Center or the Action button |
+| The widget **Next session** | Under the Lock Screen's clock. The wide one names the session, its day and start time, the round one shows strength or ride |
+| "Start today's session in Capybara" | Say it to Siri, or find it in Spotlight and the Shortcuts app |
+
+Each opens the session already under way, else the first one planned for today that is still to do, else **Today**. Nothing starts until you tap Start.
 
 ## On the Home Screen
 

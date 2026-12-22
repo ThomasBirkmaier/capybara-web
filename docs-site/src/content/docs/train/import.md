@@ -10,8 +10,8 @@ spec: Imported activities
 
 Pair the Edge once, then load its rides whenever you come home.
 
-1. Open Settings › Devices › **Bike computer** and tap **Search for a Garmin Edge**. Tap your Edge in the list. It is found also while Garmin Connect is connected to it, so you don't need to unpair it there.
-2. After a ride, open Ride › **All rides**, tap the import button in the bar, then **Load from** and your Edge's name.
+1. Open Settings › Devices and tap **Bike computer**. Tap your Edge under **Nearby**. It is found also while Garmin Connect is connected to it, so you don't need to unpair it there.
+2. After a ride, open Ride › **All rides**, tap the import button in the bar, then **Load from** and your Edge's name. **Import rides from** your Edge, under **Bike computer** in Devices, leads there too.
 3. Keep the Edge switched on and close to the phone. The app looks at every file on the Edge, about a minute, then loads the rides you don't have yet. You can leave the app meanwhile.
 4. Check the preview and import.
 
