@@ -17,6 +17,8 @@ Pair the Edge once, then load its rides whenever you come home.
 
 The app finds every ride on the Edge, also the ones Garmin Connect has already synced. It skips a ride that starts within two minutes before or during one you already have, so copies imported from Strava and parts of a ride the Edge saved in several files don't come in twice. It loads about 2 KB a second, so a long ride takes a few minutes.
 
+The app remembers what it has judged: a ride it found in Capybara already, and an Edge ride you deleted in the app, aren't loaded from the Edge again (a file you pick by hand still brings it back). A ride the Edge lists but doesn't hand over is named in the preview and tried again next time. If the Edge stops answering, the import stops after a few seconds instead of waiting out every file.
+
 Nothing on the Edge changes: the app deletes nothing and marks nothing as synced, so Garmin Connect still gets every ride.
 
 ## Activity files
@@ -25,7 +27,9 @@ Nothing on the Edge changes: the app deletes nothing and marks nothing as synced
 2. Pick FIT, GPX or TCX files, or a whole Strava archive.
 3. Check the preview, oldest first, and import.
 
-An activity that starts within two minutes of one you already have, with a similar length, counts as a duplicate and is left out. A ride recorded on two devices counts once.
+An activity that starts within two minutes of one you already have, with a similar length, counts as a duplicate and is left out. A ride recorded on two devices counts once, and so does a planned ride you ticked off with **Log ride** and imported as well: same day, similar length.
+
+A GPX ride starts at its first point, not at the time the file was written. A file that names no sport (Apple Health's GPX export, for one) comes in as **Other** with its recording kept; **Count as ride** in its page's ⋯ menu makes it a ride with curves and map. Files shared with the app while an Edge import runs wait for it, and several shared at once go into one preview.
 
 An imported ride joins your rides on the Ride tab and gets its own page with its curves, its bests against earlier rides, other rides on the same route, and a map.
 
