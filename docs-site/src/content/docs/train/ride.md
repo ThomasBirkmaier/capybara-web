@@ -11,8 +11,8 @@ spec: Riding on the trainer
 Pair each device once. The app remembers it for its role and connects by itself the next time. Which trainers, power meters and straps work is in [Compatible devices](/capybara-web/docs/reference/devices/).
 
 1. On the **Ride** tab, open **Devices** (also under Settings › Devices).
-2. Turn the pedals to wake the trainer. It appears under **Nearby**.
-3. Tap it and choose **Pair as Trainer**. Do the same for a **Power meter** and a **Heart-rate strap**, if you have them.
+2. Turn the pedals to wake the trainer, then tap **Trainer**. The app looks for just that kind of device and lists it under **Nearby**.
+3. Tap it, and it is paired. Do the same for **Power meter** and **Heart-rate strap**, if you have them. **Search for devices** looks for everything at once and asks what a device is for.
 
 | Value | Taken from | When that source goes quiet |
 | --- | --- | --- |
@@ -85,8 +85,20 @@ The hold needs an FTP and an LTHR in your power profile; without them the segmen
 
 ## Ride without a plan
 
-Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go. The ride is recorded the same way.
+Tap **Ride free** on the Ride tab to set watts, resistance or cadence as you go. Or take a ride from the library: the Ride tab shows the three you ride most, and **All** beside **Library** opens every one, with search, filters and sorting. Both are recorded the same way.
 
 ## After the ride
 
-The ride page shows normalized power, time in target and your heart rate. Time in target leaves out the first 5 seconds of each interval, while you get up to the new target, and judges every later second by your power over the last 3 seconds. Inside the target (a target planned as one value counts with ±5 %) a second counts in full; just outside it counts in part, and the less the farther it lies, until 10 % beyond the target it counts nothing. So a few watts off cost little, while riding steadily too low or swinging hard above and below the target shows even when the average is right. An interval is green from 90 %. **Send to Strava** shares it as a FIT file; **As image** and **Save to Photos** in the ⋯ menu share its summary.
+When you finish, rate how hard the ride was from 1 to 10 (RPE). **Edit** beside it on the ride page changes it later.
+
+The ride page leads with the three figures that fit the ride and lists all others below them:
+
+| Ride | Leads with |
+| --- | --- |
+| Against a plan | Time in target, normalized power (**Weighted**), heart rate |
+| Outside, with a route | Distance, time, climbing |
+| Any other | Normalized power, time, heart rate |
+
+Against the last ride of the same session, a change shows in colour only when it is clear: from 3 % in efficiency, 3 bpm in heart rate or 1 percentage point in decoupling. **History of this session** lists every time you rode it. Tap a ride to open it, or tick two to compare their curves.
+
+Time in target leaves out the first 5 seconds of each interval, while you get up to the new target, and judges every later second by your power over the last 3 seconds. Inside the target (a target planned as one value counts with ±5 %) a second counts in full; just outside it counts in part, and the less the farther it lies, until 10 % beyond the target it counts nothing. So a few watts off cost little, while riding steadily too low or swinging hard above and below the target shows even when the average is right. An interval is green from 90 %. **Send to Strava** shares it as a FIT file; **As image** and **Save to Photos** in the ⋯ menu share its summary.

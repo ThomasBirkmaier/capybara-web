@@ -11,10 +11,13 @@ A block holds weeks, each week holds training days, and each strength day holds 
 ## Plan the first week
 
 1. On the **Plan** tab, tap **+** next to **Blocks** (New block).
-2. Name it, pick the start date and the weekdays you train. The app puts one empty day on each of them.
-3. Add exercises to each day and set their sets with the wheels: number of sets, reps, target RPE, weight or hold time.
+2. Keep the suggested name or type your own, then pick the start date and the weekdays you train. The app puts one empty day on each of them.
+3. Open each day and tap **Add exercise**. To change a day later, tap **Edit**; the **+** next to **Done** adds another exercise.
+4. Tap an exercise's sets to set them with the wheels: number of sets, reps, target RPE, weight or hold time.
 
-Mark a set as AMRAP to do as many reps as you can. It shows as "reps+".
+An exercise's ⋯ moves it up or down, replaces or removes it.
+
+Switch on **AMRAP** under the wheels, for one set or for all, to do as many reps as you can. It shows as "reps+".
 
 ## Create the other weeks
 
@@ -39,7 +42,7 @@ A new block stays a draft and never starts by itself. Tap **Schedule block**, an
 
 While it runs, **Today** shows the week under **This week**, with a card below it for the block's weeks and how far you are; tap it to open the block on the Plan tab.
 
-A block closes by itself once every day is trained or skipped. **Close block** and **Reopen block** do it by hand.
+A block closes by itself once every day is trained or skipped. **Close block** in its ⋯ menu ends it earlier and takes the sessions still to come out of your calendar. **Reopen** in an earlier block's ⋯ menu opens it again.
 
 ## Next time
 

@@ -28,6 +28,8 @@ Each day's load feeds two running averages:
 | Fatigue | 7 days | What you did lately |
 | Form | Fitness − fatigue | Positive when you're fresh |
 
+Some way below zero is normal while you train hard. The Progress tab marks form in yellow only when it is unusually low, below −30 % of your fitness: with a fitness of 50, below −15.
+
 ## The Load page
 
 Progress › Load › Details shows the load over 6 weeks, 6 months, a year or everything.
