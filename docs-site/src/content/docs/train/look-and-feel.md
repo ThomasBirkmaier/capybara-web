@@ -14,9 +14,9 @@ Open Settings › **Appearance** and pick one of five schemes. Light and dark fo
 | --- | --- |
 | **Lavender** | Capybara's violet, rides in rose. The default |
 | **Graphite** | Black and white, color only for data: strength in blue, rides in orange |
-| **Fjord** | Cool petrol blue, rides in amber |
-| **Moss** | Calm forest green, rides in rust |
-| **Ember** | Warm signal orange, rides in blue |
+| **Fjord** | Glacier blue, rides in pale sand |
+| **Moss** | Lichen green, rides in clay |
+| **Ember** | Glowing orange, rides in pale slate blue |
 
 <p class="cap-shot"><img class="lt" src="/capybara-web/docs/color-schemes-light.png" width="1596" height="652" loading="lazy" alt="Today in the five schemes, from left: Lavender, Graphite, Fjord, Moss and Ember."><img class="dk" src="/capybara-web/docs/color-schemes-dark.png" width="1596" height="652" loading="lazy" alt="Today in the five schemes in dark mode, from left: Lavender, Graphite, Fjord, Moss and Ember."></p>
 
