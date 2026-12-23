@@ -1,6 +1,6 @@
 ---
 title: What Claude can send back
-description: New blocks, week plans, revisions of the running block, past training, logged sheets and focus.
+description: New blocks, week plans, revisions of an open block, past training, logged sheets and focus.
 spec: Claude exchange - block plans
 ---
 
@@ -10,7 +10,7 @@ spec: Claude exchange - block plans
 | --- | --- | --- |
 | Block | Creates a new, fully planned block, or replaces one that hasn't begun | Logged training |
 | Week | Moves days of the running block and sets their notes and start times | Exercises and sets |
-| Revision | Changes the open days of the running block, adds or removes days and weeks | Trained days |
+| Revision | Changes the open days of a block that is running or hasn't begun, adds or removes days and weeks | Trained days |
 | History | Adds past training as closed blocks, for example from old spreadsheets | The current blocks |
 | Log | Fills in the sets of a hand-filled weekly sheet Claude read from a photo | Days that already have sets |
 | Focus | Sets your focus per main lift and the bike, shown in Progress | Plans |
