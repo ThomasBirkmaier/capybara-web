@@ -1,5 +1,5 @@
 {
-  "commit": "707e087e137c5a6e34177a639a17b17686923a71",
+  "commit": "d4c8772977f6381aa3c85413b65ef90c11634d07",
   "elements": {
     "decision": 9,
     "glossary-term": 37,
@@ -7,7 +7,7 @@
     "system-requirement": 342
   },
   "format": "capybara.spec-summary",
-  "generatedAt": "2026-12-22T23:17:19Z",
+  "generatedAt": "2026-12-23T00:01:32Z",
   "packages": 23,
   "verification": {
     "counts": {
