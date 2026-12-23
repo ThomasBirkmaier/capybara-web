@@ -57,17 +57,29 @@ You don't have to watch the clock. Three light taps count down the last 3 second
 
 ## Read the cards while you ride
 
-Each of the three cards answers one question with a small graph beside the number.
+Each of the three cards shows your value with its target large below it, and answers one question with a small graph beside them. Whether you are on target and your zone stand at the top of the card.
 
-- **Power: where am I, and what comes next?** The graph spans the whole ride from the start. Each column is 30 seconds in the colour of its zone, faint when it missed the target of its segment. The planned segments stand behind the columns, so you see the next interval coming, and the top corner counts down to it ("02:28 → 250 W").
+- **Power: where am I, and what comes next?** The graph spans the whole ride from the start. Each column is 30 seconds in the colour of its zone, faint when it missed the target of its segment. The planned segments stand behind the columns, so you see the next interval coming.
 - **Heart rate: how does my body respond?** The same columns across the whole ride, on a fixed scale of your heart-rate zones. Drift and recovery between intervals show at a glance.
 - **Cadence: how even is my pedalling?** One column per rpm, showing how often you rode it in this segment, with the share on target above it.
 
 A finished column never changes. Nothing scrolls, and only the newest column grows. A free ride's graph starts at 30 minutes wide and widens as you ride. Its cadence covers the last 10 minutes.
 
-Above the cards, the interval card shows the whole ride as a strip in the same zone colours as Today and the library, with the ridden part faded, and the running interval's progress bar in its zone's colour.
+Above the cards, the interval card shows the whole ride as a strip in the same zone colours as Today and the library, with the ridden part faded, and the running interval's progress bar in its zone's colour. It also counts the hard intervals and the time left: "Effort 5 of 16 · 18 min left".
 
-Want only the cards on the screen? Pull them far down or far up past their edge. A light tap tells you it's far enough; let go, and the bar at the top with Back, the ride time, End and the device rings slides away, and so do Pause and Skip at the bottom. Pull once more to bring them back. Hints that need an answer, such as the form hint or Undo after a skip, and a lost device always stay.
+The field at the bottom always shows what comes next: how long it lasts, its watts and its cadence.
+
+Want only the cards on the screen? Pull them far down or far up past their edge. A light tap tells you it's far enough; let go, and the bar at the top with Back, the ride time, End and the device rings slides away, and so do Pause and Skip at the bottom. Pull once more to bring them back. The field at the bottom, hints that need an answer, such as the form hint or Undo after a skip, and a lost device always stay.
+
+## Make the efforts easier or harder
+
+An interval session too hard to finish today, or an unusually good day? Tap **−** or **+** in the field at the bottom. Each tap moves the interval you are in and every hard one still to come by 5 % of the plan, down to −30 % or up to +15 %, and the trainer follows at once. Warm-up, recoveries and cool-down keep their watts. During a recovery the change starts with the next effort.
+
+The field shows how far you moved them and what that means in watts, such as "−10 %, 260 → 235". Efforts with different targets each move from their own. The plan and the library stay as they were.
+
+The app counts each second against the target that was set at that moment, so an interval you turned down in time is still on target. The change is saved with the ride and shown on its page, and Claude sees when and by how much you moved the efforts. Once you have, the app no longer suggests changing the form during that ride.
+
+There is no **−** and **+** in an FTP test, in a segment that holds your heart rate and after the last effort.
 
 ## Heart-rate brake on long easy rides
 
