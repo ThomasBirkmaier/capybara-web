@@ -1,13 +1,13 @@
 {
-  "commit": "6778899b7bcf938dbb487b54e5cf51b10766f14c",
+  "commit": "d9c5a08c5510ae8e3cf1f937d74fd7bf40364ab8",
   "elements": {
     "decision": 9,
     "glossary-term": 38,
     "need": 83,
-    "system-requirement": 346
+    "system-requirement": 347
   },
   "format": "capybara.spec-summary",
-  "generatedAt": "2026-12-23T20:18:59Z",
+  "generatedAt": "2026-12-23T20:42:48Z",
   "packages": 23,
   "verification": {
     "counts": {
@@ -15,10 +15,10 @@
       "indirect": 0,
       "open": 0,
       "outdated": 0,
-      "verified": 343
+      "verified": 344
     },
     "share": 1,
-    "total": 343
+    "total": 344
   },
   "version": 1
 }
