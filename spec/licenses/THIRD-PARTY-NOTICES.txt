@@ -2754,7 +2754,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ------------------------------------------------------------------------
 
-es-toolkit 1.53.0
+es-toolkit 1.53.2
 License: MIT
 
 MIT License
