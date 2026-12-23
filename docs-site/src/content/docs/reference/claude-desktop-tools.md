@@ -13,7 +13,7 @@ spec: MCP server for Claude Desktop
 | `list_athletes` | Your own profile and every coached athlete |
 | `export_status` | When the app last exported, the plans waiting, imported or rejected, and what a coach would bring up now, including sessions over a limit a decision in the coach notes sets |
 | `profile` | 1RMs and their estimates, power profile, load curves with the fatigue over the sets, blocks, recent rides; where a block's strength days lie once week plans moved them |
-| `focus` | The focus in force and where you stand against it |
+| `focus` | The newest focus, when it begins, the one in force until then, and where you stand |
 | `week_details` | One week with its days, exercises and rides; each ride with its target in watts and the last ride of the same workout; the two days before and after the week from any block, imported activities, and sessions missed in the week before, with a mark for leg days; findings per day, the week's totals, the sessions over a decision's limit, and the week against the four before it (load, systemic load, sets at RPE 9 or more). Asked without a week, it shows the week the app shows as current; `next`, `previous`, a number or a date pick another |
 | `plan_days` | A block's open days, ready to edit into a revision or a block that replaces it: each with its id, checksum, note and sets as plan rows, and the kg the app plans for each set |
 | `ride_templates` | The interval library, with the template a variant is based on |
