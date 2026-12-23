@@ -8,15 +8,18 @@ spec: Today, training load and focus
 
 You set the focus with Claude. It comes into the app as a plan file of the kind *focus*, after a preview of old and new values. The app keeps older focus versions in order.
 
-## Where you stand
+## When it begins
 
-The Progress tab shows the focus as one card, with Claude's note as its title:
+A focus can begin on a later day, usually the first day of the block Claude wrote it for. Until then the focus you had before stays in force, and the card says when the next one begins. If you had none, the card shows the new focus with its start day. A focus without a start day applies as soon as you adopt it.
 
-- Each weekly target as twelve small squares, filled for each week it was reached, and how many of the twelve.
+## The Focus card
+
+The Progress tab shows the focus as one card, titled **Focus**:
+
 - Each main lift and the bike with a dot for build (green) or keep (grey), the value now, and one bar: now filled, the best so far pale, the floor and the goal as ticks with their numbers below. A value below the floor reads in orange with a down arrow; one whose last session is a while ago carries a clock.
 - The lifts and the bike outside the focus with their six-week trend.
 
-The info button shows when the focus was set and how the bar is read. Every row opens the lift's or the bike's page. With VoiceOver, each row is read as one sentence with all its values.
+The info button shows Claude's note, when the focus was set and when it begins, in how many of the last twelve weeks each weekly target was reached, and how the bar is read. Every row opens the lift's or the bike's page. With VoiceOver, each row is read as one sentence with all its values.
 
 ## Plans are checked against it
 
