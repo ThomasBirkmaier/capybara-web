@@ -14,7 +14,7 @@ RPE says how hard a set was: RPE 10 is the last rep you could do, RPE 8 leaves t
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | % of 1RM | 100 | 95.5 | 92.2 | 89.2 | 86.3 | 83.7 | 81.1 | 78.6 | 76.2 | 73.9 |
 
-RPE is kept between 6 and 10, and half steps lie halfway between their neighbours.
+A planned RPE lies between 6 and 10, and half steps lie halfway between their neighbours.
 
 ## Example
 
