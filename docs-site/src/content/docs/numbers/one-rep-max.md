@@ -10,6 +10,8 @@ spec: 1RM and learning the athlete
 
 Every set gives an estimated 1RM from its weight, reps and RPE, through the [RPE table](/capybara-web/docs/numbers/loads/). Only sets of 1 to 8 reps at RPE 7 to 10 count as reliable. Precise sets count more than vague ones.
 
+A set logged as **< 6** never touches your 1RM. A set at RPE 6 or 6.5 gives only a vague hint, and the running estimate leaves it out when it reads more than 10 % below a well-supported estimate: such a set was simply too easy to say anything. Example: with a 1RM of 100 kg, 3 × 20 kg logged at RPE 6 doesn't pull the estimate down.
+
 ## The estimate
 
 From the reliable sets, the app keeps a running estimate per main lift, with a band that shows how sure it is. The estimate stays plausible through a pause, a deload week or a lighter block.

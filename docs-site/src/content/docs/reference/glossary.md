@@ -147,7 +147,7 @@ See [ERG mode](#erg-mode), [Activity](#activity).
 
 ### RPE
 
-How hard a set was, from 6 to 10 in half steps. RPE 10 means no more rep was possible, RPE 8 means two more reps were left. Also called: Rate of perceived exertion.
+How hard a set was, from 6 to 10 in half steps. RPE 10 means no more rep was possible, RPE 8 means two more reps were left. A logged set can also be **< 6**, easier than the scale reaches. Also called: Rate of perceived exertion.
 
 ### Segment
 
