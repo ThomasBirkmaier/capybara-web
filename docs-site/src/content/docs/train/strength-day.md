@@ -9,9 +9,9 @@ spec: Strength session
 ## Log your sets
 
 1. On **Today**, the day's card lists its exercises in short rows, main lifts and their variations marked with a filled dot. Tap the list to see the whole plan, then tap **Start** (or **Start training** in the plan). The stopwatch starts, or with your first logged set.
-2. For a main lift or a variation, the app suggests a weight range from your 1RM, the planned reps and the target RPE.
-3. Change weight, reps or RPE with the wheels if they differ, then log the set. Under the next set you see what you did in that set last week.
-4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Move its end with **−15 s** and **+15 s**, or end it early, also from the Lock Screen. A light tap tells you when 10 seconds are left, and another when the rest is over.
+2. For a main lift or a variation, the app suggests a weight from your 1RM, the planned reps and the target RPE. The next set stands in large type, for example **70 kg × 5 @8**: the small **@8** is the target RPE. A set planned without one shows none, and an AMRAP set reads **6+**.
+3. Change weight, reps or RPE with the wheels if they differ, then log the set. Under the next set you see what you did in that set last week, written the same way.
+4. The rest timer starts: 3 minutes after a main lift, 90 seconds otherwise, or what you last chose for the exercise. Move its end with **−15 s** and **+15 s**, or end it early, also from the Lock Screen, which names the next set too. A light tap tells you when 10 seconds are left, and another when the rest is over.
 5. After the last set, the session finishes by itself. **Finish** at the top ends it earlier; with sets still open, it asks first.
 
 The finished day then shows everything on one page: whether the plan was met, the time and your hard sets, then each exercise with its sets. Each card looks like the planned day's, with weight, reps and RPE per set, and a ✓ for each set you did; where a set differed from the plan, the plan stands in small print under it, or once above the sets when all of them differed from the same plan. A main lift's card ends with its estimated 1RM and the change since last time.
