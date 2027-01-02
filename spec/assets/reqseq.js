@@ -115,12 +115,35 @@
         }
         into.remove();
     };
+    // The guard of the drawings (see the file comment), once for the page: a policy a script adds to the head counts
+    // from then on, besides the page's own, and what the page has loaded stays.
+    let guarded = false;
+    const guard = async () => {
+        if (guarded) {
+            return;
+        }
+        if (document.readyState !== "complete") {
+            await new Promise((resolve) => {
+                browser.addEventListener("load", resolve);
+            });
+        }
+        const policy = document.createElement("meta");
+        policy.setAttribute("http-equiv", "Content-Security-Policy");
+        policy.setAttribute("content", settings.policy);
+        document.head.append(policy);
+        guarded = true;
+    };
     const redraw = () => {
         if (mermaid === undefined || blocks.length === 0) {
             return queue;
         }
+        // Mermaid would look for diagrams of its own when the page has loaded, before `draw` configures it.
+        mermaid.startOnLoad = false;
         // A failed drawing leaves the page as it is and never stops the drawings of later theme changes.
-        queue = queue.then(() => draw(mermaid)).catch(() => undefined);
+        queue = queue
+            .then(guard)
+            .then(() => draw(mermaid))
+            .catch(() => undefined);
         return queue;
     };
     const apply = (choice) => {
@@ -169,7 +192,7 @@
         });
     }
     return redraw();
-})({"mermaid":{"startOnLoad":false,"securityLevel":"strict","deterministicIds":true,"suppressErrorRendering":true,"htmlLabels":false,"maxTextSize":50000,"maxEdges":500,"theme":"base"},"secure":["secure","securityLevel","startOnLoad","maxTextSize","suppressErrorRendering","maxEdges","theme","themeVariables","themeCSS","htmlLabels","fontFamily","deterministicIds","darkMode"],"colours":{"background":"sheet","primaryColor":"raised","primaryTextColor":"text","primaryBorderColor":"edge","secondaryColor":"sheet","secondaryTextColor":"text","secondaryBorderColor":"edge","tertiaryColor":"sheet","tertiaryTextColor":"text","tertiaryBorderColor":"rule","mainBkg":"raised","nodeBorder":"edge","clusterBkg":"sheet","clusterBorder":"rule","lineColor":"muted","textColor":"text","titleColor":"text","edgeLabelBackground":"sheet","noteBkgColor":"sheet","noteTextColor":"text","noteBorderColor":"rule","actorBkg":"raised","actorBorder":"edge","actorTextColor":"text","actorLineColor":"muted","signalColor":"text","signalTextColor":"text","labelBoxBkgColor":"raised","labelBoxBorderColor":"edge","labelTextColor":"text","loopTextColor":"text","activationBkgColor":"rule","activationBorderColor":"edge","sequenceNumberColor":"sheet","labelColor":"text","altBackground":"rule","stateBkg":"raised","stateLabelColor":"text","compositeBackground":"sheet","compositeTitleBackground":"raised","transitionColor":"muted","transitionLabelColor":"text","specialStateColor":"muted","errorBkgColor":"raised","errorTextColor":"text"},"tokens":{"text":"--sl-color-white","muted":"--sl-color-gray-3","rule":"--sl-color-gray-5","edge":"--sl-color-gray-4","sheet":"--sl-color-black","raised":"--sl-color-gray-6"}});
+})({"mermaid":{"startOnLoad":false,"securityLevel":"strict","deterministicIds":true,"suppressErrorRendering":true,"htmlLabels":false,"maxTextSize":50000,"maxEdges":500,"theme":"base"},"secure":["secure","securityLevel","startOnLoad","maxTextSize","suppressErrorRendering","maxEdges","theme","themeVariables","themeCSS","htmlLabels","fontFamily","deterministicIds","darkMode"],"policy":"img-src data:; font-src data:; style-src 'unsafe-inline'","colours":{"background":"sheet","primaryColor":"raised","primaryTextColor":"text","primaryBorderColor":"edge","secondaryColor":"sheet","secondaryTextColor":"text","secondaryBorderColor":"edge","tertiaryColor":"sheet","tertiaryTextColor":"text","tertiaryBorderColor":"rule","mainBkg":"raised","nodeBorder":"edge","clusterBkg":"sheet","clusterBorder":"rule","lineColor":"muted","textColor":"text","titleColor":"text","edgeLabelBackground":"sheet","noteBkgColor":"sheet","noteTextColor":"text","noteBorderColor":"rule","actorBkg":"raised","actorBorder":"edge","actorTextColor":"text","actorLineColor":"muted","signalColor":"text","signalTextColor":"text","labelBoxBkgColor":"raised","labelBoxBorderColor":"edge","labelTextColor":"text","loopTextColor":"text","activationBkgColor":"rule","activationBorderColor":"edge","sequenceNumberColor":"sheet","labelColor":"text","altBackground":"rule","stateBkg":"raised","stateLabelColor":"text","compositeBackground":"sheet","compositeTitleBackground":"raised","transitionColor":"muted","transitionLabelColor":"text","specialStateColor":"muted","errorBkgColor":"raised","errorTextColor":"text"},"tokens":{"text":"--sl-color-white","muted":"--sl-color-gray-3","rule":"--sl-color-gray-5","edge":"--sl-color-gray-4","sheet":"--sl-color-black","raised":"--sl-color-gray-6"}});
 (function searchScript(settings) {
     const browser = globalThis;
     const { document, navigator, location } = browser;
