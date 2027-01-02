@@ -24,7 +24,7 @@ The app proposes a new 1RM only when the sets clearly say so:
 - at least three recent training days carry it,
 - and the last two days agree.
 
-Take it over, and it holds from that day on. The running block plans with it.
+Take it over, and it holds from that day on. The running block plans its open days with it; the days already trained keep the 1RM they were trained with.
 
 ## Records
 
@@ -33,3 +33,5 @@ Once the estimate rests on three training days in four weeks, a set counts as a 
 ## A block's 1RMs
 
 A block freezes the 1RMs valid at its start and plans with them, unless you take over a new one during the block. Until you log something in it, it follows a 1RM you enter, correct or delete. A value that a plan from Claude set for the block stays.
+
+A block's 1RM changes during the block only when you take over an estimate or confirm a revision from Claude that sets one. Only the open days plan with the new value. Each day you have already trained, skipped or started keeps the 1RM it planned with, so its planned weights and its statistics stay as they were.
