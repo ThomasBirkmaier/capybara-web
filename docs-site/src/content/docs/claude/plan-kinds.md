@@ -17,6 +17,8 @@ spec: Claude exchange - block plans
 
 Block and week plans and revisions can give a session a start time, such as 18:30. The app shows it on Today and in the plan, and **Add to Calendar** puts the session at that time instead of the time you chose. Entries already in your calendar keep their time.
 
+A revision may also set a new block 1RM for a main lift, for example when the running estimate shows that a deliberately low start 1RM can go up. The preview shows each one old → new, and warns when it moves by 10 % or more. Only the open days plan with the new value; trained days keep theirs.
+
 Block and week plans and revisions may also adjust the 1RM factors of variations and, for any lifting exercise, its systemic load and muscle shares. These values never change on their own: Claude suggests them with a reason, and the preview lists every change, old and new, before you confirm.
 
 In a block plan or a revision, Claude may write lighter rows before the work sets of an exercise without an RPE, with their weight in kg. In the session such a row starts without an RPE and is logged without one unless you pick one, and it doesn't count as a set before the work sets.
